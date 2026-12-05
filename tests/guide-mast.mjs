@@ -65,7 +65,8 @@ export async function guideMast(context, home, touch = false) {
     await rows.first().waitFor()
     assert.equal(await nav.locator('.mast-group[open]').count(), 1)
     assert.match(await rows.first().innerText(), /Light and Rainbow/)
-    assert.equal(await rows.count(), 3)
+    assert.equal(await rows.count(), 4)
+    assert.match(await rows.last().getAttribute('href'), /\/studio\/archives-design\/$/)
     await rows.locator('img').evaluateAll(images => Promise.all(images.map(img => img.decode())))
     if (touch) {
       await page.screenshot({ path: fileURLToPath(new URL('masthead-menu-mobile.png', shots)), animations: 'disabled' })
