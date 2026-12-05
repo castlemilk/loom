@@ -19,6 +19,7 @@ const groups = [
     'Graph studies',
     [
       ['cards', 'Around Canva · cards', 'cards/'],
+      ['archives-design', 'Archives Design · artwork graph', 'archives-design/'],
       ['model', 'Wire model', '?example=wire-model'],
       ['sections', 'Section atlas', '?example=clusters'],
     ],

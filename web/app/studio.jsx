@@ -406,7 +406,7 @@ function Workbench({ sample }) {
   }
   function selectDataset(value) {
     if (value === 'blank') { startGraph('Untitled graph'); return }
-    if (value === 'wikispeedia' || value === 'cards') { location.assign(studioURL + value + '/'); return }
+    if (['wikispeedia', 'cards', 'archives-design'].includes(value)) { location.assign(studioURL + value + '/'); return }
     pickGraph(value)
     const example = getAtlas(value) || Object.hasOwn(notebookSamples, value) ? value : { sections: 'clusters', model: 'wire-model', full: 'full', stress: 'stress' }[value]
     setExampleURL(example)

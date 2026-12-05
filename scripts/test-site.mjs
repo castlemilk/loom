@@ -21,6 +21,7 @@ import { studioAuthoring } from '../tests/studio-authoring.mjs'
 import { studioExport } from '../tests/studio-export.mjs'
 import { studioWires } from '../tests/studio-wires.mjs'
 import { studioAtlases } from '../tests/studio-atlases.mjs'
+import { archiveDemo } from '../tests/archive-demo.mjs'
 import { studioProgressive } from '../tests/studio-progressive.mjs'
 import { studioConnections, studioTopicLayout, studioTopicMotion } from '../tests/studio-topic-layout.mjs'
 import { studioAtlasControls } from '../tests/studio-atlas-controls.mjs'
@@ -55,6 +56,9 @@ try {
   console.log(await graphMcpJourney(context, home, { live: !!liveURL }), await graphMcpJourney(mobile, home, { touch: true, live: !!liveURL }))
   await exampleJourney(context, home)
   await exampleJourney(mobile, home, true)
+  const archive = new URL('studio/archives-design/', home).href
+  console.log({ archive: await archiveDemo(await context.newPage(), archive),
+    archiveMobile: await archiveDemo(await mobile.newPage(), archive, { touch: true }) })
   const docs = await sdkDocs(context, home)
   const mobileDocs = await sdkDocs(mobile, home, true)
   console.log({ docs, mobileDocs })

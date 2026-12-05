@@ -6,3 +6,6 @@ artifacts/
 .agents/skills/antialgorithm/
 generated_images/
 .DS_Store
+
+/demo/archives-design/layout-worker.js
+/web/public/examples/archives-design/

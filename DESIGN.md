@@ -62,3 +62,9 @@ On narrow screens the strip occupies a full row. Opening a tool focuses its inpu
 ## Runtime ownership
 
 The studio inherits its paper, text, rule, accent and type tokens from `demo/studio.css`. `web/app/globals.css` owns the studio's graph tools, legend and responsive controls. `src/theme.ts` and the studio's theme adapter own graph colour and geometry. `web/app/fields.jsx` owns shared controls. The working interaction examples and typed settings live in the README.
+
+### Archives Design study
+
+The Explorer uses the guide’s paper, graphite and copper palette. A single compact toolbar holds metadata search, grouping and group filtering. Graph and List share the same result set. Keep the graph and artwork inspector adjacent on a wide screen and stack them on phones. The list includes small covers, sortable metadata and page controls. Links in the inspector go to the indexed source.
+
+Covers keep their visible proportions in Auto fit. Keep the curved face and subtle depth when changing shape. Force and Hybrid move full-size artwork past group icons. Keep the canvas position, wire endpoints and hit target aligned. During pan and zoom, move the artwork layer as a unit. Load the small same-origin WebP sheet once and mount cards only when their projected bounds enter the viewport.

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Archives Design · Loom Studio</title>
+<link rel="stylesheet" href="./archive.css">
+<body class="la-standalone">
+  <nav aria-label="Studio">
+    <a href="../">Loom Studio</a>
+  </nav>
+  <main class="loom-archive" id="archive-demo"><p role="status">Loading Archives Design…</p></main>
+  <script type="module">
+    import { mountArchiveDemo } from './view.js'
+    const root = document.getElementById('archive-demo')
+    try {
+      const response = await fetch('./corpus.json')
+      if (!response.ok) throw new Error('Archive data is unavailable.')
+      mountArchiveDemo(root, await response.json(), new URL('./', location.href), './layout-worker.js')
+    } catch (error) {
+      root.querySelector('[role="status"]').textContent = 'Could not open the archive. ' + error.message
+    }
+  </script>
+</body>
+</html>

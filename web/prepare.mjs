@@ -64,6 +64,11 @@ for (const name of Object.keys(atlases)) {
   await copyFile(new URL('demo/atlases/' + name + '.json', root), target('./public/examples/' + name + '.json'))
 }
 await copyFile(new URL('dist/layout-worker.js', root), target('./public/layout-worker.js'))
+const archiveAssets = target('./public/examples/archives-design/')
+await mkdir(archiveAssets, { recursive: true })
+for (const name of ['corpus.json', 'covers.webp', 'layout-worker.js'])
+  await copyFile(new URL('demo/archives-design/' + name, root), new URL(name, archiveAssets))
+await cp(new URL('demo/archives-design/icons/', root), new URL('icons/', archiveAssets), { recursive: true })
 await cp(new URL('dist/atlas-runtime/', root), target('./public/atlas-runtime/0.8.12/'), {recursive:true})
 await copyFile(new URL('dist/editor.schema.json', root), target('./public/editor.schema.json'))
 await copyFile(new URL('dist/wire-effects.schema.json', root), target('./public/wire-effects.schema.json'))

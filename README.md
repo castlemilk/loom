@@ -626,3 +626,9 @@ The performance workflow targets a hardware runner labelled `loom-perf`. The har
 Steady-state throughput counts completed WebGL fences over 72 camera-motion frames, including GPU drain. The same 5k and 25k positioned fixtures run once with the default renderer settings and once with the console preset, three wire kinds, patch cables, grid, lane guides and labels. Input latency measures trusted keyboard events during a live 5,000-node layout. The 25,000-node memory sample sums live JS heap growth, backing stores, explicit GL allocations and an estimate of the colour/depth framebuffer. Browser compositor and graphics-driver allocations are outside that measurement.
 
 The [hardware results](benchmarks/m2-max.json) record raw startup samples, throughput, idle work, input latency, memory, settlement and codec timings. The standalone performance command exits unsuccessfully for any missed hard budget.
+
+## Archives Design study
+
+Open **Archives Design** from the Studio graph picker. The [standalone demo](demo/archives-design/index.html) uses the same 128-record snapshot as the hosted Studio. Run `npm run dev` and open `/demo/archives-design/` to try it locally. The demo links to the source catalogue and each artwork’s indexed record.
+
+The graph uses a single WebP cover sheet. Loom projects the canvas, links and picking coordinates while an HTML layer renders the curved cards. Pan and zoom update one layer transform. Node transforms change only when their world positions move. The optional demo worker separates artwork from group icons before it publishes its layout.

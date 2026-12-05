@@ -28,6 +28,7 @@ export function serve(port = 0, isolated = true) {
           '.css': 'text/css',
           '.json': 'application/json',
           '.png': 'image/png',
+          '.webp': 'image/webp',
         }[path.extname(filename)] ?? 'application/octet-stream',
       )
       if (isolated) {

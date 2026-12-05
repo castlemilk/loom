@@ -46,6 +46,11 @@ export async function publicMarkdown(site) {
       'It is an example of exploring and citing relationships, not a comprehensive or current company directory.',
       docs('Build relationship cards', 'navigation') + ' · ' + link('Open Graph Studio', 'studio/'),
     ])],
+    'studio/archives-design/': ['Archives Design artwork graph', paragraph([
+      'Browse a snapshot of 128 graphic design books, posters and other printed works. Search titles and metadata, group the graph by a catalogue field or a visual label, or open the list to sort the records.',
+      'Force and Hybrid move artwork away from central group icons. Auto fit follows the cover proportions. Portrait, Square and Landscape keep a consistent card shape.',
+      link('Download the snapshot metadata', 'examples/archives-design/corpus.json') + ' · ' + namedLink('Original archive', 'https://archives.design/'),
+    ])],
     'studio/wikispeedia/': ['Wikispeedia: Wikipedia topic map', paragraph([
       'Explore the historical Wikispeedia dataset of 4,604 articles and 119,882 directed hyperlinks. Open a topic to expand its articles; inspect selected cross-topic links to reach an archived source. Not every link has a retained excerpt.',
       'The on-demand version reads clusters through SQLite/WASM over HTTP byte ranges. The all-at-once option loads the equivalent data from JSON.',

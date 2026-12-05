@@ -308,10 +308,12 @@ byId('count').oninput = (e) => {
 }
 for (const n of nodeCounts) byId('node-counts').append(new Option(n.toLocaleString('en') + ' nodes · ' + (n * 4).toLocaleString('en') + ' links', 'count-' + n))
 for (const [key, item] of Object.entries(catalog)) byId('atlas-options').append(new Option(item.title, key))
+if (embedded) byId('dataset').querySelector('[value="archives-design"]').remove()
 const graphPicker = mountGraphPicker(byId('dataset'))
 byId('atlas-article').onchange = (event) => graph?.select(event.target.value || null)
 byId('dataset').onchange = () => {
   const value = byId('dataset').value
+  if (value === 'archives-design') { location.assign('./archives-design/'); return }
   if (catalog[value]) {
     byId('theme').value = 'sketchbook'
     byId('blend').value = '100'

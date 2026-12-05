@@ -1,0 +1,105 @@
+.loom-archive {
+  --la-paper: #f5f3ea;
+  --la-ink: #202721;
+  --la-rule: #d6d8cc;
+  --la-accent: #9b4427;
+  color: var(--la-ink);
+  box-sizing: border-box;
+  width: min(100%, 100rem);
+  margin: 0 auto;
+  padding: 18px clamp(12px, 3vw, 36px) 26px;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+.la-header, .la-filters, .la-graph-tools, .la-tabs, .la-zoom, .la-pagination {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.la-header { justify-content: space-between; align-items: end; padding: 10px 0 16px; border-bottom: 1px solid var(--la-rule); }
+.la-header h1 { font: 400 clamp(2.8rem, 6vw, 4.5rem)/.95 "Instrument Serif", Georgia, serif; margin: 0; }
+.la-header p { margin: 8px 0 0; color: #52584e; }
+.loom-archive button, .loom-archive select, .loom-archive input {
+  border: 1px solid var(--la-rule); border-radius: 5px; background: #fffdf6; color: var(--la-ink);
+  min-height: 34px; padding: 4px 10px; font: inherit;
+}
+.loom-archive button:not(:disabled), .loom-archive select { cursor: pointer; }
+.loom-archive button:disabled { opacity: .5; }
+.loom-archive button[aria-selected="true"] { background: #26382d; color: #fffdf6; border-color: #26382d; }
+.loom-archive :focus-visible { outline: 2px solid var(--la-accent); outline-offset: 2px; }
+.la-filters { align-items: end; margin-top: 12px; }
+.la-filters label, .la-graph-tools label { display: flex; flex-direction: column; gap: 3px; font-size: 12px; }
+.la-filters label:first-child { flex: 1 1 180px; max-width: 28rem; }
+.la-filters select { max-width: min(42vw, 18rem); }
+.la-status { margin: 9px 0; color: #52584e; font-variant-numeric: tabular-nums; }
+.la-workspace { display: grid; gap: 12px; min-width: 0; align-items: start; }
+.la-workspace > * { min-width: 0; }
+@media (min-width: 1024px) {
+  .la-workspace:has(.la-inspector:not([hidden])) { grid-template-columns: minmax(0, 1fr) minmax(16rem, 24rem); }
+}
+.la-graph, .la-list, .la-inspector, .la-empty { background: #fffdf6; border: 1px solid var(--la-rule); border-radius: 7px; overflow: hidden; }
+.la-graph-tools { align-items: end; padding: 8px 12px; border-bottom: 1px solid var(--la-rule); }
+.la-zoom { margin-left: auto; }
+.la-stage { position: relative; overflow: hidden; background: #fbf7ed; }
+.la-stage canvas { display: block; height: clamp(23rem, 60vh, 43rem); width: 100%; touch-action: none; cursor: grab; }
+.la-stage canvas:active { cursor: grabbing; }
+.la-artwork-layer, .la-hub-layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; transform-origin: 0 0; }
+.la-artwork-layer { will-change: transform; }
+.loom-archive .la-card {
+  position: absolute; top: 0; left: 0; display: block; min-height: 0; border: 0; border-radius: 0;
+  padding: 0; background: none; color: inherit; pointer-events: none;
+  perspective: 280px;
+}
+.la-card::before, .la-card-face { position: absolute; inset: 0; transform: rotateX(4deg) rotateY(-9deg); }
+.la-card::before { content: ""; inset: 1px -1px -1px 1px; border-radius: 7%; background: #595447; box-shadow: 0 2px 4px #30291f44; }
+.la-card-face {
+  display: grid; place-items: center; overflow: hidden;
+  border-radius: 8% 10% 11% 8%;
+  clip-path: shape(from 10% 2%, curve to 90% 4% with 50% -2%, curve to 100% 14% with 100% 5%,
+    line to 100% 89%, curve to 90% 98% with 100% 98%, curve to 10% 98% with 50% 102%,
+    curve to 0 87% with 0 96%, line to 0 11%, curve to 10% 2% with 0 4%, close);
+  background: linear-gradient(120deg,#cec6b4,#f6efe4 50%,#d5cabc);
+}
+.la-card-face::after { position: absolute; content: ""; inset: 0; background: linear-gradient(95deg,#201a202b,transparent 38%,#201a2020); }
+.la-card-cover { display: block; max-height: 100%; background-repeat: no-repeat; }
+.la-card[aria-current="true"]::before { box-shadow: 0 0 0 2px var(--la-accent); }
+.loom-archive .la-hub {
+  position: absolute; left: 0; top: 0; display: grid; justify-items: center; gap: 4px; min-height: 0; padding: 0;
+  border: 0; background: transparent; pointer-events: auto; transform-origin: 50% 0;
+}
+.la-hub img { display: block; transform: translateY(-50%); }
+.la-hub > span {
+  padding: 1px 4px; margin-top: -7px; max-width: 100px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  color: #3a392e; background: #fffdf6e8; border-radius: 3px; font-size: 9px;
+}
+.la-inspector { padding: 14px; }
+.la-inspector .la-close { float: right; margin-left: 6px; }
+.la-inspector h2 { margin: 0 0 12px; font: 400 2rem/1.1 "Instrument Serif", Georgia, serif; }
+.la-inspector p { color: #464d41; }
+.la-detail-cover { width: auto; max-width: 100%; max-height: 150px; background-repeat: no-repeat; margin: 12px auto; }
+.la-inspector dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; }
+.la-inspector dt { color: #52584e; }
+.la-inspector dd { margin: 0; overflow-wrap: anywhere; }
+.la-inspector a { color: #7e371e; }
+.la-empty { padding: 16px; margin: 0; }
+.la-table-wrap { overflow-x: auto; }
+.la-list table { width: 100%; border-collapse: collapse; min-width: 38rem; text-align: left; }
+.la-list th, .la-list td { padding: 6px 10px; border-bottom: 1px solid var(--la-rule); }
+.la-list th button, .la-list td button { border: 0; background: transparent; padding: 2px 0; text-align: left; }
+.la-list td:first-child { min-width: 14rem; }
+.la-list-cover { display: inline-grid; vertical-align: middle; width: 34px; height: 42px; place-items: center; margin-right: 7px; background: #f0eadc; }
+.la-list-cover span { display: block; max-width: 100%; background-repeat: no-repeat; }
+.la-pagination { padding: 7px 10px; justify-content: end; }
+.loom-archive [hidden] { display: none; }
+@media (max-width: 640px) {
+  .la-header { align-items: start; }
+  .la-filters label:first-child { flex-basis: 100%; max-width: none; }
+  .la-filters select { max-width: 39vw; }
+  .la-stage canvas { height: 23rem; }
+  .la-zoom { margin-left: 0; }
+}
+.la-source { color: #52584e; font-size: 12px; margin: 14px 0 0; }
+.la-source a { color: #7e371e; }
+.la-standalone { margin: 0; background: #f5f3ea; }
+.la-standalone > nav { padding: 12px 24px; border-bottom: 1px solid #d6d8cc; font: 14px system-ui, sans-serif; }
+.la-standalone > nav a { color: #26382d; text-underline-offset: 3px; }

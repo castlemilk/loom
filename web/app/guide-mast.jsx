@@ -20,6 +20,8 @@ const sections = [
       icon: 'explore.webp', image: 'wikipedia-map.jpg', caption: 'Unfold the topic map' },
     { name: 'Around Canva', note: 'Meet the founders and investors.', href: studioURL + 'cards/',
       icon: 'groups.webp', image: 'canva-cards.jpg', caption: 'Inspect a relationship' },
+    { name: 'Archives Design', note: 'Search and group a collection of printed works.', href: studioURL + 'archives-design/',
+      icon: 'explore.webp', image: 'explore.webp', caption: 'Browse artwork cards' },
   ] },
 ]
 

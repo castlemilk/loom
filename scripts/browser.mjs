@@ -4,6 +4,7 @@ import { chromium } from 'playwright'
 import { serve } from './serve.mjs'
 import { measure } from './measure.mjs'
 import { standaloneAtlases, studio } from '../tests/studio.mjs'
+import { archiveDemo } from '../tests/archive-demo.mjs'
 
 const bench = process.argv.includes('--bench'),
   update = process.argv.includes('--update-golden')
@@ -64,6 +65,7 @@ try {
       const page = await studioCtx.newPage(), demoURL = sites[0].url + '/demo/'
       report.studio = await studio(page, demoURL)
       report.standaloneAtlases = await standaloneAtlases(page, demoURL)
+      report.archiveDemo = await archiveDemo(await studioCtx.newPage(), demoURL + 'archives-design/')
     } finally {
       await studioCtx.close()
     }

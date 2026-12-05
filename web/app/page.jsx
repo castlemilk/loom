@@ -88,7 +88,11 @@ export default function FieldGuide() {
               <div className="example-copy"><h3 id={'example-' + id}>{example.name}</h3><p>{example.note}</p></div>
               <span className="example-measure">{example.measure}</span><span className="example-arrow" aria-hidden="true">↗</span>
             </a></li>
-          })}{Object.entries(atlases).map(([key, atlas]) =>
+          })}<li><a href={studioURL + 'archives-design/'} aria-labelledby="example-archives-design">
+              <img src={artURL('explore.webp')} alt="" width="76" height="76" loading="lazy" />
+              <div className="example-copy"><h3 id="example-archives-design">Archives Design</h3><p>Browse design artifacts as grouped artwork cards or a searchable list.</p></div>
+              <span className="example-measure">Artwork graph</span><span className="example-arrow" aria-hidden="true">↗</span>
+            </a></li>{Object.entries(atlases).map(([key, atlas]) =>
             <li key={key} className="collection-study"><a href={studioURL + '?example=' + key} aria-labelledby={'example-' + key}>
               <div className="example-copy"><h3 id={'example-' + key}>{atlas.title}</h3><p>{atlas.description}</p></div>
               <span className="example-measure">{Object.values(atlas.sections).reduce((n, group) => n + group.articles.length, 0)} articles</span>

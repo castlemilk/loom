@@ -77,3 +77,5 @@ await writeFile('dist/editor.schema.json', JSON.stringify(editorSchema, null, 2)
 const { wireEffectsSchema, drawingStyleSchema } = await import('../dist/wires.js')
 await writeFile('dist/wire-effects.schema.json', JSON.stringify(wireEffectsSchema, null, 2) + '\n')
 await writeFile('dist/drawing-style.schema.json', JSON.stringify(drawingStyleSchema, null, 2) + '\n')
+
+await build({ ...options, entryPoints: ['demo/archives-design/layout-worker.ts'], outdir: 'demo/archives-design' })

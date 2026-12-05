@@ -1,0 +1,7432 @@
+{
+  "atlas": [
+    1792,
+    896
+  ],
+  "entries": [
+    {
+      "id": "historic-643379883181064192",
+      "title": "The Inuit Print / L'estampe inuit",
+      "description": "1977 · Ottawa · National Museums of Canada",
+      "year": "1977",
+      "classification": "Unclassified",
+      "creator": "National Museums of Canada",
+      "catalogue": "Historical capture",
+      "style": "Swiss / International Typographic Style",
+      "format": "",
+      "source": "https://archive.org/details/inuitprinttravel0000nati/",
+      "cover": [
+        4,
+        8,
+        104,
+        95
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "National Museums of Canada"
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Swiss / International Typographic Style"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-642030038179512320",
+      "title": "ᑭᒐᒥᐅ ᑎᑎᑐᒐᒋᑦ / Cape Dorset 1971",
+      "description": "1971 · Cape Dorset · West Baffin Eskimo Co-Operative",
+      "year": "1971",
+      "classification": "Unclassified",
+      "creator": "Cape Dorset · West Baffin Eskimo Co-Operative",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/capedorset1971ex0000elli/mode/2up",
+      "cover": [
+        116,
+        5,
+        104,
+        102
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Cape Dorset · West Baffin Eskimo Co-Operative"
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641982413687373824",
+      "title": "Honeybees",
+      "description": "1973 · Jane Lecht",
+      "year": "1973",
+      "classification": "Unclassified",
+      "creator": "The National Geographic Society",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/Honeybees-NationalGeographic/mode/2up",
+      "cover": [
+        240,
+        4,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "The National Geographic Society"
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641844669458890752",
+      "title": "The Gutenberg Bible",
+      "description": "1456 · Mainz · Johannes Gutenberg",
+      "year": "1456",
+      "classification": "Unclassified",
+      "creator": "Mainz · Johannes Gutenberg",
+      "catalogue": "Historical capture",
+      "style": "Renaissance book typography",
+      "format": "",
+      "source": "https://archive.org/details/thegutembergbible",
+      "cover": [
+        354,
+        4,
+        75,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1450s"
+        ],
+        "creator": [
+          "Mainz · Johannes Gutenberg"
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Renaissance book typography"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Blackletter"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641809711239430144",
+      "title": "Emigre 5 – Edizione Italo-Francese",
+      "description": "1986 · Emigre Inc.",
+      "year": "1986",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0005",
+      "cover": [
+        468,
+        4,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Collage / montage"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807545576652800",
+      "title": "Emigre 23 – Culprits",
+      "description": "1992 · Emigre Inc.",
+      "year": "1992",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0023",
+      "cover": [
+        581,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807490697314304",
+      "title": "Emigre 22 – Teach",
+      "description": "1992 · Emigre Inc.",
+      "year": "1992",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0022",
+      "cover": [
+        693,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Collage / montage"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Layered / dense"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807349874622464",
+      "title": "Emigre 21 – New Faces",
+      "description": "1992 · Emigre Inc.",
+      "year": "1992",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0021",
+      "cover": [
+        805,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807293398351872",
+      "title": "Emigre 20 – Expatriates",
+      "description": "1991 · Emigre Inc.",
+      "year": "1991",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0020",
+      "cover": [
+        917,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Collage / montage"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Layered / dense"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807239466926080",
+      "title": "Emigre 19 – Starting From Zero",
+      "description": "1991 · Emigre Inc.",
+      "year": "1991",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0019",
+      "cover": [
+        1029,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807178353770496",
+      "title": "Emigre 18 – Type-Site",
+      "description": "1991 · Emigre Inc.",
+      "year": "1991",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0018",
+      "cover": [
+        1141,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807120459841536",
+      "title": "Emigre 17 – Wise Guys",
+      "description": "1991 · Emigre Inc.",
+      "year": "1991",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0017",
+      "cover": [
+        1253,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Hand lettering / script"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807055959834624",
+      "title": "Emigre 16 – Sound Design",
+      "description": "1990 · Emigre Inc.",
+      "year": "1990",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0016",
+      "cover": [
+        1365,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641807003751186432",
+      "title": "Emigre 15 – Do You Read Me?",
+      "description": "1990 · Emigre Inc.",
+      "year": "1990",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0015",
+      "cover": [
+        1477,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806935196418048",
+      "title": "Emigre 14 – Heritage",
+      "description": "1990 · Emigre Inc.",
+      "year": "1990",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "Early digital graphics",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0014",
+      "cover": [
+        1589,
+        4,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Early digital graphics"
+        ],
+        "family": [
+          "Digital and contemporary"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806840228986880",
+      "title": "Emigre 13 – Redesigning Stereotypes",
+      "description": "1989 · Emigre Inc.",
+      "year": "1989",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0013",
+      "cover": [
+        1700,
+        4,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806717023289344",
+      "title": "Emigre 12 – Press Time!",
+      "description": "1989 · Emigre Inc.",
+      "year": "1989",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0012",
+      "cover": [
+        21,
+        116,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Collage / montage"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Layered / dense"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806551673438208",
+      "title": "Emigre 11 – Ambition/Fear",
+      "description": "1989 · Emigre Inc.",
+      "year": "1989",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0011",
+      "cover": [
+        132,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806492934258688",
+      "title": "Emigre 10 – Cranbrook",
+      "description": "1988 · Emigre Inc.",
+      "year": "1988",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0010",
+      "cover": [
+        244,
+        116,
+        72,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Layered / dense"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806403943759872",
+      "title": "Emigre 9 – 4AD",
+      "description": "1988 · Emigre Inc.",
+      "year": "1988",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0009",
+      "cover": [
+        356,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806337411579904",
+      "title": "Emigre 8 – Alienation",
+      "description": "1987 · Emigre Inc.",
+      "year": "1987",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "Contemporary editorial minimalism",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0008",
+      "cover": [
+        468,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Contemporary editorial minimalism"
+        ],
+        "family": [
+          "Digital and contemporary"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806246227394560",
+      "title": "Emigre 7 – International Culture",
+      "description": "1987 · Emigre Inc.",
+      "year": "1987",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0007",
+      "cover": [
+        580,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Print texture"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641806180845551616",
+      "title": "Emigre 6 – International Culture",
+      "description": "1986 · Emigre Inc.",
+      "year": "1986",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0006/",
+      "cover": [
+        692,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641805228573949952",
+      "title": "Thinking with type; a critical guide for designers, writers, editors, & students 2nd ed.",
+      "description": "2010 · Ellen Lupton",
+      "year": "2010",
+      "classification": "Unclassified",
+      "creator": "Ellen Lupton",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/thinkingwithtype0000lupt_h9e8",
+      "cover": [
+        796,
+        116,
+        88,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "2010s"
+        ],
+        "creator": [
+          "Ellen Lupton"
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641805033892102144",
+      "title": "Design with type",
+      "description": "1967 · Toronto · Carl Dair",
+      "year": "1967",
+      "classification": "Unclassified",
+      "creator": "Toronto · Carl Dair",
+      "catalogue": "Historical capture",
+      "style": "Swiss / International Typographic Style",
+      "format": "",
+      "source": "https://archive.org/details/designwithtype01dair/page/0",
+      "cover": [
+        907,
+        116,
+        89,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Toronto · Carl Dair"
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Swiss / International Typographic Style"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "historic-641804887824433152",
+      "title": "Emigre 24 – Neomania",
+      "description": "1992 · Emigre Inc.",
+      "year": "1992",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0024/",
+      "cover": [
+        1029,
+        116,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "historic-641804785217142784",
+      "title": "Emigre 4 – The magazine that ignores boundaries",
+      "description": "1986 · Emigre Inc.",
+      "year": "1986",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0004/",
+      "cover": [
+        1140,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641804672378847232",
+      "title": "Emigre 3 – The magazine that ignores boundaries",
+      "description": "1985 · Emigre Inc.",
+      "year": "1985",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0003/",
+      "cover": [
+        1252,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641804547590881280",
+      "title": "Emigre 2 – A magazine for exiles",
+      "description": "1985 · Emigre Inc.",
+      "year": "1985",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/lfaemigre0002/LFA_Emigre_0002_001_mid.jpg",
+      "cover": [
+        1364,
+        116,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "historic-641804301526794240",
+      "title": "Emigre 1 – A magazine for exiles",
+      "description": "1984 · Emigre Inc.",
+      "year": "1984",
+      "classification": "Unclassified",
+      "creator": "Emigre Inc.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/LFAEmigre0001/",
+      "cover": [
+        1477,
+        116,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Emigre Inc."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "historic-641801276193161216",
+      "title": "Canada Ink — Volume 4",
+      "description": "1920 · Toronto · Canada Printing Ink Co.",
+      "year": "1920",
+      "classification": "Unclassified",
+      "creator": "Toronto · Canada Printing Ink Co.",
+      "catalogue": "Historical capture",
+      "style": "",
+      "format": "",
+      "source": "https://archive.org/details/canadainkbeingis04cana/",
+      "cover": [
+        1590,
+        116,
+        67,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "Toronto · Canada Printing Ink Co."
+        ],
+        "catalogue": [
+          "Historical entries"
+        ],
+        "availability": [
+          "Availability unlisted"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "curwenharoldprinting1948",
+      "title": "Printing",
+      "description": "The 70th instalment in the Puffin Picture Book series. This booklet concisely explains the basics of how traditional printing works. This is an Archive Exclusive.",
+      "year": "1948",
+      "classification": "Editorial, Education",
+      "creator": "Harold Curwen",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/curwenharoldprinting1948",
+      "cover": [
+        1684,
+        125,
+        104,
+        86
+      ],
+      "groups": {
+        "classification": [
+          "Editorial",
+          "Education"
+        ],
+        "decade": [
+          "1940s"
+        ],
+        "creator": [
+          "Harold Curwen"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Archive Exclusive"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "baltotype-handy-boxes",
+      "title": "Baltotype Handy Boxes",
+      "description": "A 1965 catalog/specimen book of “handy boxes” of letterpress printing type by Baltotype \\(formerly the Baltimore Type and Composition Company\\).",
+      "year": "1952",
+      "classification": "Type Specimens",
+      "creator": "Baltotype",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/baltotype-handy-boxes",
+      "cover": [
+        16,
+        228,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "Baltotype"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "dair-typographicquest-1",
+      "title": "A Typographic Quest 1",
+      "description": "Booklet number one of Carl Dair’s series A Typographic Quest, made for the West Virginia Pulp and Paper Company.",
+      "year": "1964",
+      "classification": "Education, Typography",
+      "creator": "Carl Dair",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/dair-typographicquest-1",
+      "cover": [
+        137,
+        228,
+        62,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Typography"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Carl Dair"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "dair-typographicquest-2",
+      "title": "A Typographic Quest 2: Display Types",
+      "description": "Booklet number two of Carl Dair’s series A Typographic Quest, made for the West Virginia Pulp and Paper Company.",
+      "year": "1965",
+      "classification": "Education, Typography",
+      "creator": "Carl Dair",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/dair-typographicquest-2",
+      "cover": [
+        249,
+        228,
+        61,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Typography"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Carl Dair"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "dair-typographicquest-3",
+      "title": "A Typographic Quest 3: Type to read",
+      "description": "Booklet number three of Carl Dair’s series A Typographic Quest, made for the West Virginia Pulp and Paper Company.",
+      "year": "1965",
+      "classification": "Education, Typography",
+      "creator": "Carl Dair",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/dair-typographicquest-3",
+      "cover": [
+        361,
+        228,
+        61,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Typography"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Carl Dair"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "dair-typographicquest-4",
+      "title": "A Typographic Quest 4: Space",
+      "description": "Booklet number four of Carl Dair’s series A Typographic Quest, made for the West Virginia Pulp and Paper Company.",
+      "year": "1966",
+      "classification": "Education, Typography",
+      "creator": "Carl Dair",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/dair-typographicquest-4",
+      "cover": [
+        473,
+        228,
+        62,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Typography"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Carl Dair"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "dair-typographicquest-5",
+      "title": "A Typographic Quest 5: Contrast",
+      "description": "Booklet number five of Carl Dair’s series A Typographic Quest, made for the West Virginia Pulp and Paper Company.",
+      "year": "1967",
+      "classification": "Education, Typography",
+      "creator": "Carl Dair",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/dair-typographicquest-5",
+      "cover": [
+        585,
+        228,
+        61,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Typography"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Carl Dair"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Hand lettering / script"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "dair-typographicquest-6",
+      "title": "A Typographic Quest 6: Etcetera",
+      "description": "Booklet number six of Carl Dair’s series A Typographic Quest, made for the West Virginia Pulp and Paper Company.",
+      "year": "1968",
+      "classification": "Education, Typography",
+      "creator": "Carl Dair",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/dair-typographicquest-6",
+      "cover": [
+        697,
+        228,
+        62,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Typography"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Carl Dair"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "wmhpageco-chromaticwoodtype",
+      "title": "Specimens of Chromatic Wood Type",
+      "description": "Wm. H. Page & Co. Specimens of chromatic wood type, borders, etc. manufactured by Wm. H. Page & Co. The Co., Greeneville, Conn. : 1874. \\[98\\] leaves : col. ill. ; 47 cm.",
+      "year": "1874",
+      "classification": "Type Specimens",
+      "creator": "Wm. H. Page & Co.",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/wmhpageco-chromaticwoodtype",
+      "cover": [
+        801,
+        228,
+        77,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1870s"
+        ],
+        "creator": [
+          "Wm. H. Page & Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "apple-logostandards1987",
+      "title": "Apple Logo Standards",
+      "description": "This is a poster \\(scanned in overlapping sections\\) outlining the standards for displaying Apple Computer’s logo in the late 1980’s. The rainbow-style Apple logo was dropped when Steve Jobs returned a decade later.",
+      "year": "1987",
+      "classification": "Branding, Posters",
+      "creator": "Apple",
+      "catalogue": "Current catalogue",
+      "style": "Corporate identity modernism",
+      "format": "",
+      "source": "https://archives.design/collection/apple-logostandards1987",
+      "cover": [
+        915,
+        228,
+        74,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Branding",
+          "Posters"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Apple"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Corporate identity modernism"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Identity / standards manual"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "nasa-graphicstandards1976",
+      "title": "NASA Graphics Standards Manual",
+      "description": "The visual communications system that NASA employed in the 70s so it was known to those who read their publications, saw our vehicle markings and signboards and the logotype that unmistakably brands them as NASA’s.",
+      "year": "1976",
+      "classification": "Branding",
+      "creator": "NASA",
+      "catalogue": "Current catalogue",
+      "style": "Corporate identity modernism",
+      "format": "",
+      "source": "https://archives.design/collection/nasa-graphicstandards1976",
+      "cover": [
+        1026,
+        228,
+        76,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Branding"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "NASA"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Corporate identity modernism"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Identity / standards manual"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "atf-typespecimenbook1906",
+      "title": "American Line Type Book",
+      "description": "Specimens of printing types, borders and ornaments from the American Type Founders Co.",
+      "year": "1906",
+      "classification": "Type Specimens",
+      "creator": "American Type Founders",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/atf-typespecimenbook1906",
+      "cover": [
+        1145,
+        228,
+        61,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1900s"
+        ],
+        "creator": [
+          "American Type Founders"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Blackletter"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "atf-typespecimenbook1923",
+      "title": "ATF Specimen Book & Catalogue",
+      "description": "Specimens of printing types, borders and ornaments from the American Type Founders Co.",
+      "year": "1923",
+      "classification": "Type Specimens",
+      "creator": "American Type Founders",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/atf-typespecimenbook1923",
+      "cover": [
+        1254,
+        228,
+        68,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "American Type Founders"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "baltimoretype-typespecimen1929",
+      "title": "A Catalogue of Type",
+      "description": "The 1929 type specimen book of the Baltimore Type and Composition Company \\(Later known as “Baltotype”\\).",
+      "year": "1929",
+      "classification": "Type Specimens",
+      "creator": "Baltimore Type",
+      "catalogue": "Current catalogue",
+      "style": "Art Deco",
+      "format": "",
+      "source": "https://archives.design/collection/baltimoretype-typespecimen1929",
+      "cover": [
+        1364,
+        228,
+        71,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "Baltimore Type"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Art Deco"
+        ],
+        "family": [
+          "Early modernism"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "geobruce-typespecimen1848",
+      "title": "Specimens of Printing Types",
+      "description": "The 1848 type specimen book of types cast by George Bruce & Co., at 13 Chambers Street in New York City.",
+      "year": "1848",
+      "classification": "Type Specimens",
+      "creator": "George Bruce & Co",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/geobruce-typespecimen1848",
+      "cover": [
+        1483,
+        228,
+        58,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1840s"
+        ],
+        "creator": [
+          "George Bruce & Co"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "hamiltonwood-typespecimen1880",
+      "title": "Specimens of Holly Wood Type",
+      "description": "Specimens of wood type from Hamilton Manufacturing Co., in Two Rivers, Wisconsin.",
+      "year": "1880",
+      "classification": "Type Specimens",
+      "creator": "Hamilton Manufacturing Co.",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/hamiltonwood-typespecimen1880",
+      "cover": [
+        1585,
+        228,
+        77,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1880s"
+        ],
+        "creator": [
+          "Hamilton Manufacturing Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Slab serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "mackellarsmiths-typespecimen1892",
+      "title": "Compact Book of Specimens",
+      "description": "Specimens of printing types and ornaments from Mackellar Smiths & Jordan Co., in Philadelphia",
+      "year": "1892",
+      "classification": "Type Specimens",
+      "creator": "Mackellar Smiths & Jordan Co.",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/mackellarsmiths-typespecimen1892",
+      "cover": [
+        1703,
+        228,
+        66,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1890s"
+        ],
+        "creator": [
+          "Mackellar Smiths & Jordan Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "randavery-typespecimen1865",
+      "title": "Rand & Avery’s Specimens",
+      "description": "Specimens of printing types and ornaments from Rand & Avery Co., in Cornhill, Boston.",
+      "year": "1865",
+      "classification": "Type Specimens",
+      "creator": "Rand & Avery Co.",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/randavery-typespecimen1865",
+      "cover": [
+        24,
+        340,
+        63,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1860s"
+        ],
+        "creator": [
+          "Rand & Avery Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "tubbs-typespecimen1880",
+      "title": "Tubbs Wood Type",
+      "description": "Specimens of wood type from Tubbs & Co., in South Windham, Connecticut.",
+      "year": "1880",
+      "classification": "Type Specimens",
+      "creator": "Tubbs & Co.",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/tubbs-typespecimen1880",
+      "cover": [
+        126,
+        340,
+        84,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1880s"
+        ],
+        "creator": [
+          "Tubbs & Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Slab serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "aiga-graphicdesignusa7",
+      "title": "Graphic Design USA 7",
+      "description": "375 pages : 32 cm. AIGA Medlalist 1985 // Design Leadership Award // Book show // Communication graphics // Functional graphics // The cover show. Issued by AIGA",
+      "year": "1986",
+      "classification": "Annuals, Books",
+      "creator": "American Institute of Graphic Arts",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/aiga-graphicdesignusa7",
+      "cover": [
+        241,
+        340,
+        78,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Annuals",
+          "Books"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "American Institute of Graphic Arts"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "thevignellicanon",
+      "title": "The Vignelli Canon",
+      "description": "A glimpse into what famous graphic designer Massimo Vignelli understood as good design.",
+      "year": "2009",
+      "classification": "Education",
+      "creator": "Massimo Vignelli",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/thevignellicanon",
+      "cover": [
+        355,
+        340,
+        74,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education"
+        ],
+        "decade": [
+          "2000s"
+        ],
+        "creator": [
+          "Massimo Vignelli"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "floppysleeves-winter",
+      "title": "Floppy Sleeves: Winter Frost Edition",
+      "description": "A random scanning of floppy disk sleeves from contributed collections - scanned at 600dpi into TIFF by Vuescan, by Jason Scott.",
+      "year": "1975",
+      "classification": "Ephemera, Packaging",
+      "creator": "",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/floppysleeves-winter",
+      "cover": [
+        452,
+        347,
+        104,
+        89
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera",
+          "Packaging"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Creator unlisted"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Packaging / label"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "theater-newberrylibrarybox162b",
+      "title": "Theater programs",
+      "description": "Part of the Newberry’s collection of programs, playbills, and scrapbooks for theatrical productions, including music recitals, opera, some motion pictures, and other spectacles in addition to drama. Programs from Chicago, New York City, and England make up a large portion of the…",
+      "year": "1821",
+      "classification": "Ephemera, Posters",
+      "creator": "Newberry Library",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/theater-newberrylibrarybox162b",
+      "cover": [
+        581,
+        340,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera",
+          "Posters"
+        ],
+        "decade": [
+          "1820s"
+        ],
+        "creator": [
+          "Newberry Library"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "graphis-annual1985",
+      "title": "Graphis Annual 85/86",
+      "description": "The Graphis international annual of advertising and editorial graphics.",
+      "year": "1985",
+      "classification": "Annuals, Books",
+      "creator": "Graphis Press",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/graphis-annual1985",
+      "cover": [
+        687,
+        340,
+        82,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Annuals",
+          "Books"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Graphis Press"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "aiga-graphicdesignusa10",
+      "title": "Graphic Design USA 10",
+      "description": "The AIGA graphic design annual for 1989. It is touted as “a permanent reference of the year’s most significant graphic design, including annual reports, catalogs, packaging, brochures, posters, stationery, and more, with a complete index of professionals involved in the creation…",
+      "year": "1989",
+      "classification": "Books, Annuals",
+      "creator": "American Institute of Graphic Arts",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/aiga-graphicdesignusa10",
+      "cover": [
+        800,
+        340,
+        79,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books",
+          "Annuals"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "American Institute of Graphic Arts"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Collage / montage"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "aiga-yearindesign22",
+      "title": "365 AIGA Year in Design 22",
+      "description": "A 10\" x 10\", 440-page, full-color volume documenting the results of AIGA’s 2001 competitions. Selections from the 2001 competitions were featured in the 365: AIGA Annual Design Exhibition 22 at the AIGA National Design Center and can be found online in the AIGA Design Archives.",
+      "year": "2002",
+      "classification": "Books, Annuals",
+      "creator": "American Institute of Graphic Arts",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/aiga-yearindesign22",
+      "cover": [
+        901,
+        340,
+        102,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books",
+          "Annuals"
+        ],
+        "decade": [
+          "2000s"
+        ],
+        "creator": [
+          "American Institute of Graphic Arts"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "aiga-designfornonprofits",
+      "title": "Graphic Design for Non-Profit Organizations",
+      "description": "The title is fairly self explanitory, this is a book about design for not-for-profits. It was published by the AIGA with writing by Massimo Vignelli and Peter Laundy, This publication was supported by the National Endowment for the Arts, Design Arts Program.",
+      "year": "1980",
+      "classification": "Books, Education",
+      "creator": "Massimo Vignelli",
+      "catalogue": "Current catalogue",
+      "style": "Swiss / International Typographic Style",
+      "format": "",
+      "source": "https://archives.design/collection/aiga-designfornonprofits",
+      "cover": [
+        1025,
+        340,
+        78,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books",
+          "Education"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Massimo Vignelli"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Swiss / International Typographic Style"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "lindsaytype-typespecimen1890",
+      "title": "Specimens of Printing Types",
+      "description": "A type specimen book of printing types, borders, and ornaments from the Lindsay Type Foundry.",
+      "year": "1890",
+      "classification": "Type Specimens",
+      "creator": "Lindsay Type Foundry",
+      "catalogue": "Current catalogue",
+      "style": "Victorian commercial print",
+      "format": "",
+      "source": "https://archives.design/collection/lindsaytype-typespecimen1890",
+      "cover": [
+        1124,
+        348,
+        104,
+        87
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1890s"
+        ],
+        "creator": [
+          "Lindsay Type Foundry"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Victorian commercial print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "emmawillard-history",
+      "title": "Picture of Nations; or Perspective Sketch of the Course of Empire",
+      "description": "An early example of information design. This infographic contains a chronological picture of nations, or perspective sketch of the course of empire. And the progressive geography of the World, in a series of maps, adapted to the different epochas of the history.",
+      "year": "1836",
+      "classification": "Information",
+      "creator": "Emma Willard",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/emmawillard-history",
+      "cover": [
+        1236,
+        358,
+        104,
+        67
+      ],
+      "groups": {
+        "classification": [
+          "Information"
+        ],
+        "decade": [
+          "1830s"
+        ],
+        "creator": [
+          "Emma Willard"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Information graphic"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "williamcaslon-typespecimen1734",
+      "title": "A Specimen",
+      "description": "A broadside \\(25 x 43cm\\) specimen sheet of the typefaces and language support issued by the letter founder William Caslon I from his Chiswell-Street Foundry. Caslon’s fonts were loved for their uniformity and clearness in printing and have continued to be popular even after his…",
+      "year": "1734",
+      "classification": "Type Specimens",
+      "creator": "William Caslon I",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/williamcaslon-typespecimen1734",
+      "cover": [
+        1359,
+        340,
+        81,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1730s"
+        ],
+        "creator": [
+          "William Caslon I"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "janwhite-colorelectronicage",
+      "title": "Color for the Electronic Age",
+      "description": "A book about how to use colour effectively in any medium of design; for both clarity, and impact.",
+      "year": "1990",
+      "classification": "Education, Books",
+      "creator": "Jan White",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/janwhite-colorelectronicage",
+      "cover": [
+        1472,
+        340,
+        79,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Jan White"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "mitpress-duchgraphicdesign",
+      "title": "Dutch Graphic Design: A Century",
+      "description": "Translation of: Grafische vormgeving in Nederland. This book is the first comprehensive account of the development of graphic design in the Netherlands, from its beginnings in 1890 to the present.",
+      "year": "1993",
+      "classification": "Education, Books",
+      "creator": "Kees Broos; Paul Hefting",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/mitpress-duchgraphicdesign",
+      "cover": [
+        1586,
+        340,
+        76,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Kees Broos; Paul Hefting"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "postersandtheirdesigners1924",
+      "title": "Posters & Their Designers",
+      "description": "A4 sized book of 150 pages. A rich source of material for anyone interested in graphic/poster design before the Second World War. This book contains somewhere in the region of 400 examples of early 20th century posters; from travel, early advertising for Boots, Nestles,…",
+      "year": "1924",
+      "classification": "Posters, Books",
+      "creator": "The Studio Ltd.",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/postersandtheirdesigners1924",
+      "cover": [
+        1699,
+        340,
+        73,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Posters",
+          "Books"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "The Studio Ltd."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "characteresdaffices1937",
+      "title": "Charactères D'Affiches",
+      "description": "A booklet of type specimens for use in poster printing from the French foundry Deberny et Peignot in Paris. Some pages have red markings on them, presumably because specimens like these were also working documents for the commercial artists and printers of the period.",
+      "year": "1937",
+      "classification": "Type Specimens",
+      "creator": "Deberny et Peignot",
+      "catalogue": "Current catalogue",
+      "style": "Art Deco",
+      "format": "",
+      "source": "https://archives.design/collection/characteresdaffices1937",
+      "cover": [
+        16,
+        452,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1930s"
+        ],
+        "creator": [
+          "Deberny et Peignot"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Art Deco"
+        ],
+        "family": [
+          "Early modernism"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Slab serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "cbcstrategy1983",
+      "title": "The Strategy of the CBC",
+      "description": "The broadcasting policy plans of the Board of Directors of the Canadian Broadcasting Corporation, in response to the request of the Minister of Communications. This book features the CBC logo and branding that was done by Burton Kramer & Associates before it was simplified by…",
+      "year": "1983",
+      "classification": "Ephemera",
+      "creator": "Canadian Broadcasting Corporation / Société Radio Canada",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/cbcstrategy1983",
+      "cover": [
+        128,
+        452,
+        79,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Canadian Broadcasting Corporation / Société Radio Canada"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "janwhite-chartsandgraphs",
+      "title": "Using Charts and Graphs",
+      "description": "Jan White provides a unique how-to guide and “idea file” for everyone who needs to use charts and graphs imaginatively. He discusses why, how, when, and where to use different kinds of charts and graphs—pies, bars and columns, curve and surface diagrams, flowcharts, maps,…",
+      "year": "1984",
+      "classification": "Education, Books, Information",
+      "creator": "Jan White",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/janwhite-chartsandgraphs",
+      "cover": [
+        240,
+        452,
+        79,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books",
+          "Information"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Jan White"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "plakatschriften1927",
+      "title": "Plakatschriften",
+      "description": "A poster and wood type specimen book by Schelter & Giesecke. Some of the typefaces include Nymphe, Nathan, Naxos, Naufikaa, and Breite fette Grotesk. Makes use of bold colours and big type.",
+      "year": "1927",
+      "classification": "Type Specimens",
+      "creator": "Schelter & Giesecke",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/plakatschriften1927",
+      "cover": [
+        340,
+        467,
+        104,
+        74
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "Schelter & Giesecke"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "aiga-designculture",
+      "title": "Design Culture",
+      "description": "Presenting a significant selection of seventy-eight essays, interviews, and symposia from the pioneering AIGA Journal of Graphic Design, Design Culture examines the coming of age of graphic design as a profession and its role in shaping our culture. A diverse group of leading…",
+      "year": "1997",
+      "classification": "Education, Books",
+      "creator": "Woody Pirtle",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/aiga-designculture",
+      "cover": [
+        470,
+        452,
+        67,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Woody Pirtle"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "aiga-graphicdesignusa2",
+      "title": "Graphic Design USA 2",
+      "description": "The AIGA graphic design annual for 1981.",
+      "year": "1982",
+      "classification": "Annuals, Books",
+      "creator": "American Institute of Graphic Arts",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/aiga-graphicdesignusa2",
+      "cover": [
+        579,
+        452,
+        74,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Annuals",
+          "Books"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "American Institute of Graphic Arts"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "letraset-specimens1964",
+      "title": "Letreaset Instant Lettering Samples",
+      "description": "Several brochures and samples of Letraset instant lettering showing their utility to graphic designers of the period. It’s lettering you just rub down\\!",
+      "year": "1964",
+      "classification": "Type Specimens",
+      "creator": "Arthur Brown & Bro., Inc.",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/letraset-specimens1964",
+      "cover": [
+        706,
+        452,
+        44,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Arthur Brown & Bro., Inc."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Hand lettering / script"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "linotypemanual1923",
+      "title": "The Manual of Linotype Typography",
+      "description": "A manual of linotype typography, prepared to aid users and producers of printing in securing greater unity and real beauty in the printed page.",
+      "year": "1923",
+      "classification": "Type Specimens",
+      "creator": "Mergenthaler Linotype Company",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/linotypemanual1923",
+      "cover": [
+        800,
+        452,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "Mergenthaler Linotype Company"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "olivetti-tetractys-brochure",
+      "title": "Olivetti Tetractys Brochure",
+      "description": "An advertising brochure for the Olivetti Tetractys. Possibly done by the graphic designer Marcello Nizzoli?",
+      "year": "1956",
+      "classification": "Ephemera",
+      "creator": "Maybe Marcello Nizzoli (unverified)",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/olivetti-tetractys-brochure",
+      "cover": [
+        915,
+        452,
+        74,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "Maybe Marcello Nizzoli (unverified)"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "triartspresstypefaces",
+      "title": "Olde Typefaces at Tri-Arts Press, Inc.",
+      "description": "Specimens of old typefaces from the Frederic Nelson Phillips Collection of Antique Exotic Ancient Typefaces. The typefaces are printed on a variety of different paper stocks of varying colours. And since the types are used, you can see the wear on them through the prints.",
+      "year": "1966",
+      "classification": "Type Specimens",
+      "creator": "Tri-Arts Press",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/triartspresstypefaces",
+      "cover": [
+        1018,
+        452,
+        91,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Tri-Arts Press"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "janwhite-masteringgraphics",
+      "title": "Mastering Graphics",
+      "description": "Mastering Graphics supplies you with all the information you need to know about choosing the right format for your publication-whether newsletter, magazine, magtab, magapaper, or tabloid. how to make your publication’s name its hallmark · using typography effectively · how to…",
+      "year": "1983",
+      "classification": "Education, Books",
+      "creator": "Jan White",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/janwhite-masteringgraphics",
+      "cover": [
+        1136,
+        452,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Jan White"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Layered / dense"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "phototypositor1965",
+      "title": "Photo Typositor",
+      "description": "An advertising brocure for the Photo Typositor; a film typesetting tool. Includes overview, text examples, and examples of use in other posters, as well as theory of operation.",
+      "year": "1965",
+      "classification": "Type Specimens",
+      "creator": "Photo Typositor, Inc.",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/phototypositor1965",
+      "cover": [
+        1236,
+        462,
+        104,
+        83
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Photo Typositor, Inc."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Hand lettering / script"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "janwhite-graphicdesignelectronicage",
+      "title": "Graphic Design for the Electronic Age",
+      "description": "A manual covering the basic principles of effective design directed at professionals using traditional typesetting equipment and nondesigners working with desktop publishing. Practical information is given on how to choose typeface and size, the selection of column width,…",
+      "year": "1988",
+      "classification": "Education, Books",
+      "creator": "Jan White",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/janwhite-graphicdesignelectronicage",
+      "cover": [
+        1360,
+        452,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Jan White"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "speedballtextbook-posterdesign1950",
+      "title": "Speedball Textbook 16th Edition",
+      "description": "The 16th edition of Speedball’s textbook on lettering. The pages are watermarked, but you can still use it as a learning resource or admire the unique letterforms.",
+      "year": "1950",
+      "classification": "Education, Books",
+      "creator": "Hunt Pen Co.",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/speedballtextbook-posterdesign1950",
+      "cover": [
+        1477,
+        452,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "Hunt Pen Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "olivetti-divisumma-brochure",
+      "title": "Olivetti Divisumma Brochure",
+      "description": "An advertising brochure for the Olivetti Divisumma electric calculator.",
+      "year": "1955",
+      "classification": "Ephemera",
+      "creator": "Olivetti & Co.",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/olivetti-divisumma-brochure",
+      "cover": [
+        1587,
+        452,
+        74,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "Olivetti & Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "All-over pattern"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "ihaveadream-usps",
+      "title": "I Have a Dream",
+      "description": "This stunning 68-page volume, tells the inspirational stories of 28 African Americans through USPS postage stamps. The book contains original portraits by the artist Thomas Blackshear II. Creative direction and design was done by Terrence McCaffrey.",
+      "year": "1991",
+      "classification": "Education, Books",
+      "creator": "Terrence McCaffery",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/ihaveadream-usps",
+      "cover": [
+        1696,
+        452,
+        79,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Terrence McCaffery"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Print texture"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "blackpantherv3n5",
+      "title": "The Black Panther, Vol. 3, No. 5,",
+      "description": "This edition of The Black Panther newspaper features design work by Emory Douglas, the Revolutionary Artist and Minister of Culture for the Black Panther Party from 1967 to roughly 1980. Not only is Emory Douglas’ work visually stunning, it is also an important piece of history…",
+      "year": "1969",
+      "classification": "Ephemera",
+      "creator": "Emory Douglas",
+      "catalogue": "Current catalogue",
+      "style": "Activist screenprint graphics",
+      "format": "",
+      "source": "https://archives.design/collection/blackpantherv3n5",
+      "cover": [
+        22,
+        564,
+        68,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Emory Douglas"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Activist screenprint graphics"
+        ],
+        "family": [
+          "Postmodern and independent"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Print texture"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "blackpantherguardian",
+      "title": "Panthers! Guardian Supplement",
+      "description": "This supplementary issue of The Guardian newspaper features design work by Emory Douglas, the Revolutionary Artist and Minister of Culture for the Black Panther Party from 1967 to roughly 1980. Not only is Emory Douglas’ work visually stunning, it is also an important piece of…",
+      "year": "1970",
+      "classification": "Ephemera",
+      "creator": "Emory Douglas",
+      "catalogue": "Current catalogue",
+      "style": "Activist screenprint graphics",
+      "format": "",
+      "source": "https://archives.design/collection/blackpantherguardian",
+      "cover": [
+        131,
+        564,
+        73,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Emory Douglas"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Activist screenprint graphics"
+        ],
+        "family": [
+          "Postmodern and independent"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "songoftheboat",
+      "title": "Song of the Boat",
+      "description": "A beautiful storybook filled with stunning woodcut prints. The writing of the book is by award winning author Lorenz Graham and illustrations by Leo and Diane Dillon. Recognized in 1976 by the AIGA for it’s design and illustrations in the Fifty Books of the Year exhibition.",
+      "year": "1975",
+      "classification": "Books",
+      "creator": "Crowell",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/songoftheboat",
+      "cover": [
+        228,
+        565,
+        104,
+        102
+      ],
+      "groups": {
+        "classification": [
+          "Books"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Crowell"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Print texture"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "pariswxposition-webdubois",
+      "title": "African American Photographs Assembled for 1900 Paris Exposition",
+      "description": "A collection of W.E.B. Du Bois’ hand-drawn infographics of African American life made for the Paris Exposition of 1900. The charts manage to condense an huge amount of information into a set of easy to digest visualizations that are strikingly modern in nature.",
+      "year": "1900",
+      "classification": "Information",
+      "creator": "W. E. B. Du Bois",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/pariswxposition-webdubois",
+      "cover": [
+        350,
+        564,
+        83,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Information"
+        ],
+        "decade": [
+          "1900s"
+        ],
+        "creator": [
+          "W. E. B. Du Bois"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Information graphic"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "windows95demo",
+      "title": "Windows 95 Demo",
+      "description": "Months prior to the release of Windows 95, PC magazines provided a promotional floppy disk from Microsoft containing an interactive guide showcasing the new features of the operating system. This is an interactive example of early interactive/user experience design. The demo is…",
+      "year": "1995",
+      "classification": "Interactive",
+      "creator": "Microsoft",
+      "catalogue": "Current catalogue",
+      "style": "Early digital graphics",
+      "format": "",
+      "source": "https://archives.design/collection/windows95demo",
+      "cover": [
+        452,
+        564,
+        104,
+        103
+      ],
+      "groups": {
+        "classification": [
+          "Interactive"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Microsoft"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Early digital graphics"
+        ],
+        "family": [
+          "Digital and contemporary"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Digital rendering"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "macpaint1984",
+      "title": "MacPaint",
+      "description": "This is an interactive example of early interactive/user experience design. It features the user experience and icon design work of Susan Kare. The demo is able to run in your browser, just press the power button on the Internet Archive page. The demo also features a barebones…",
+      "year": "1984",
+      "classification": "Interactive",
+      "creator": "Susan Kare; Bill Atkinson",
+      "catalogue": "Current catalogue",
+      "style": "Early digital graphics",
+      "format": "",
+      "source": "https://archives.design/collection/macpaint1984",
+      "cover": [
+        572,
+        564,
+        88,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Interactive"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Susan Kare; Bill Atkinson"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Early digital graphics"
+        ],
+        "family": [
+          "Digital and contemporary"
+        ],
+        "format": [
+          "Digital artifact"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "devinnepresstypes1907",
+      "title": "Types of the De Vinne Press",
+      "description": "Specimens of printing types by the De Vinne press for the use of compositors, proofreaders and publishers.",
+      "year": "1907",
+      "classification": "Type Specimens",
+      "creator": "",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/devinnepresstypes1907",
+      "cover": [
+        693,
+        564,
+        69,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1900s"
+        ],
+        "creator": [
+          "Creator unlisted"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "applepresents1982",
+      "title": "Apple Presents… Apple",
+      "description": "This was the user onboarding program for the Apple IIe computer, this program was designed to gently lead new Apple owners to a level of confidence and competence with basic keyboard and command functions.",
+      "year": "1982",
+      "classification": "Interactive",
+      "creator": "",
+      "catalogue": "Current catalogue",
+      "style": "Early digital graphics",
+      "format": "",
+      "source": "https://archives.design/collection/applepresents1982",
+      "cover": [
+        788,
+        565,
+        104,
+        102
+      ],
+      "groups": {
+        "classification": [
+          "Interactive"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Creator unlisted"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Early digital graphics"
+        ],
+        "family": [
+          "Digital and contemporary"
+        ],
+        "format": [
+          "Packaging / label"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "olivetti-underwoodcopiaii",
+      "title": "Olivetti Underwood Copia II Brochure",
+      "description": "An advertising brochure for the Olivetti Underwood Copia II electrostatic copier. There is no date given, but based on the model number its likely from the late 1960s.",
+      "year": "1960",
+      "classification": "Ephemera",
+      "creator": "",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/olivetti-underwoodcopiaii",
+      "cover": [
+        900,
+        564,
+        104,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Creator unlisted"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "druckeratoz",
+      "title": "From A To Z",
+      "description": "This artists book features an interesting experimental mishmash of typography, and reads like a post-modern version of the chap books from the Typophiles.",
+      "year": "1977",
+      "classification": "Books",
+      "creator": "Johanna Drucker",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/druckeratoz",
+      "cover": [
+        1024,
+        564,
+        79,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Johanna Drucker"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "adcc-americanposter63",
+      "title": "American Poster ‘63",
+      "description": "A compilation of poster designs from the United States from 1963. It has a lot of good examples of high modernism in graphic design.",
+      "year": "1963",
+      "classification": "Annuals, Books, Posters",
+      "creator": "George Guido",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/adcc-americanposter63",
+      "cover": [
+        1136,
+        564,
+        79,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Annuals",
+          "Books",
+          "Posters"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "George Guido"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "pca-92annualreport",
+      "title": "92nd Annual Report",
+      "description": "The annual report for the Philidelphia College of Art. Employs bold colours, illustrations, and strong Swiss typography.",
+      "year": "1968",
+      "classification": "Ephemera, Annuals",
+      "creator": "Kenneth Hiebert; Cypher Press",
+      "catalogue": "Current catalogue",
+      "style": "Swiss / International Typographic Style",
+      "format": "",
+      "source": "https://archives.design/collection/pca-92annualreport",
+      "cover": [
+        1236,
+        564,
+        103,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera",
+          "Annuals"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Kenneth Hiebert; Cypher Press"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Swiss / International Typographic Style"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "olivetti-praxis48manual",
+      "title": "Olivetti Praxis 48 Manual",
+      "description": "The manual for the Olivetti Praxis 40 typewriter.",
+      "year": "1970",
+      "classification": "Ephemera",
+      "creator": "Bertieri Istituto Grafico",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/olivetti-praxis48manual",
+      "cover": [
+        1348,
+        564,
+        104,
+        103
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Bertieri Istituto Grafico"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Asymmetric"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "druckerhistoryofthemyworld",
+      "title": "History of the/my world",
+      "description": "A retelling of the course of western civilization. Features big typography, lots of red, and a very unique grid structure. A must read if you like history and typography.",
+      "year": "1990",
+      "classification": "Books",
+      "creator": "Johanna Drucker",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/druckerhistoryofthemyworld",
+      "cover": [
+        1470,
+        564,
+        83,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "Johanna Drucker"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "graphicartsyearbook8",
+      "title": "Eighth graphic arts production yearbook",
+      "description": "Chock full of advertising, die cuts, full color inserts, etc. Although the cover may look humble, the design work inside is absolutely stunning. Especially from pages 17 to 55.",
+      "year": "1948",
+      "classification": "Books, Annuals",
+      "creator": "Colton Press",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/graphicartsyearbook8",
+      "cover": [
+        1584,
+        564,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books",
+          "Annuals"
+        ],
+        "decade": [
+          "1940s"
+        ],
+        "creator": [
+          "Colton Press"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "olivetti-multisumma24-brochure",
+      "title": "Olivetti Multisumma 24 brochure",
+      "description": "An advertising brochure for the Olivetti Multisumma 24 electric calculator.",
+      "year": "1964",
+      "classification": "Ephemera",
+      "creator": "Olivetti & Co.",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/olivetti-multisumma24-brochure",
+      "cover": [
+        1684,
+        564,
+        104,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Olivetti & Co."
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "fournier-manueltypographiquei",
+      "title": "Manuel Typographique: Tome I",
+      "description": "A formal history of French printing types, printing, and type founding in extreme detail. A great historical reference for the period.",
+      "year": "1764",
+      "classification": "Type Specimens",
+      "creator": "Pierre Simon Fournier",
+      "catalogue": "Current catalogue",
+      "style": "Baroque and Rococo print",
+      "format": "",
+      "source": "https://archives.design/collection/fournier-manueltypographiquei",
+      "cover": [
+        23,
+        676,
+        66,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1760s"
+        ],
+        "creator": [
+          "Pierre Simon Fournier"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Baroque and Rococo print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "fournier-manueltypographiqueii",
+      "title": "Manuel Typographique: Tome II",
+      "description": "A formal history of French printing types, printing, and type founding in extreme detail. A great historical reference for the period.",
+      "year": "1764",
+      "classification": "Type Specimens",
+      "creator": "Pierre Simon Fournier",
+      "catalogue": "Current catalogue",
+      "style": "Baroque and Rococo print",
+      "format": "",
+      "source": "https://archives.design/collection/fournier-manueltypographiqueii",
+      "cover": [
+        137,
+        676,
+        61,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1760s"
+        ],
+        "creator": [
+          "Pierre Simon Fournier"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Baroque and Rococo print"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "apple-macintoshbrochure1984",
+      "title": "Apple Macintosh Brochure",
+      "description": "This is an advertising brochure for the original Macintosh from 1984. It features the old rainbow Apple logo as well as printed layouts that were typical of the period.",
+      "year": "1984",
+      "classification": "Ephemera",
+      "creator": "Apple",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/apple-macintoshbrochure1984",
+      "cover": [
+        242,
+        676,
+        76,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Apple"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "alohaairlines-brochure1970",
+      "title": "Aloha Airlines Pamphlet",
+      "description": "The front cover of the Aloha Airlines advertising pamphlet; made to give readers information about routes and prices for travel in Hawaii. The cover screams late-sixties, opting to use the typeface Avant Garde Gothic along with whimsical flower illustrations and orange on yellow…",
+      "year": "1970",
+      "classification": "Ephemera",
+      "creator": "Aloha Airlines",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/alohaairlines-brochure1970",
+      "cover": [
+        364,
+        676,
+        55,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Aloha Airlines"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "ibm-brandidentity2003",
+      "title": "IBM Brand Identity Guide",
+      "description": "A collection of 10 PDFs related to the IBM \\(International Business Machines\\) brand identity and design standards.",
+      "year": "2003",
+      "classification": "Branding",
+      "creator": "IBM",
+      "catalogue": "Current catalogue",
+      "style": "Corporate identity modernism",
+      "format": "",
+      "source": "https://archives.design/collection/ibm-brandidentity2003",
+      "cover": [
+        452,
+        688,
+        104,
+        79
+      ],
+      "groups": {
+        "classification": [
+          "Branding"
+        ],
+        "decade": [
+          "2000s"
+        ],
+        "creator": [
+          "IBM"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Corporate identity modernism"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Identity / standards manual"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "adrianfrutiger-foundryunivers",
+      "title": "Foundry Univers",
+      "description": "The type specimen booklet for Foundry Univers. While it was released by Deberny et Peignot and distributed in the United States by the American Type Founders, the type family itself was designed by Adrian Frutiger. The concept for the type family was to take advantage of the…",
+      "year": "1968",
+      "classification": "Type Specimens",
+      "creator": "Adrian Frutiger; Deberny et Peignot",
+      "catalogue": "Current catalogue",
+      "style": "Swiss / International Typographic Style",
+      "format": "",
+      "source": "https://archives.design/collection/adrianfrutiger-foundryunivers",
+      "cover": [
+        576,
+        676,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Adrian Frutiger; Deberny et Peignot"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Swiss / International Typographic Style"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "fotosetter-specimen1954",
+      "title": "Fotosetter Typefaces",
+      "description": "A one-line specimen book, dated July 1, 1954, of typefaces available for the Intertype Fotosetter composing machine.",
+      "year": "1954",
+      "classification": "Type Specimens",
+      "creator": "William Addison Dwiggins",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/fotosetter-specimen1954",
+      "cover": [
+        688,
+        676,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "William Addison Dwiggins"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "dwiggins-wadtorr",
+      "title": "WAD to RR: A Letter about Designing Type",
+      "description": "An essay in the form of a letter, expanded and edited for publication, from William Addison Dwiggins to Rudolph Ruzicka on the subject of typeface design. It is especially interesting because it explains Dwiggins’ own process and goes slightly beyond abstract “design” and…",
+      "year": "1940",
+      "classification": "Education",
+      "creator": "Harvard College Library Department of Printing and Graphic Arts",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/dwiggins-wadtorr",
+      "cover": [
+        802,
+        676,
+        76,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education"
+        ],
+        "decade": [
+          "1940s"
+        ],
+        "creator": [
+          "Harvard College Library Department of Printing and Graphic Arts"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "apple-howdoyousurvive",
+      "title": "How do you plan to survive",
+      "description": "It’s a… earthquake survival guide by Apple? I found this completely randomly and believe that it was for employees, but I couldn’t find any other documentation about it. The layout of the spreads is incredibly playful and uses cut and pasted images that remind me of Dada…",
+      "year": "1986",
+      "classification": "Ephemera",
+      "creator": "Apple",
+      "catalogue": "Current catalogue",
+      "style": "Dada photomontage",
+      "format": "",
+      "source": "https://archives.design/collection/apple-howdoyousurvive",
+      "cover": [
+        911,
+        676,
+        81,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Apple"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Dada photomontage"
+        ],
+        "family": [
+          "Early modernism"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Collage / montage"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "ibm-selectrictypespecimen1970",
+      "title": "IBM Selectric Composer Type Style Portfolio",
+      "description": "This is a catalog of fonts available for the IBM Selectric Composer electric typewriter. It uses interesting ‘font balls’ that allow the user to swap out the font that they are using for their typewriter.",
+      "year": "1970",
+      "classification": "Type Specimens, Ephemera",
+      "creator": "IBM",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/ibm-selectrictypespecimen1970",
+      "cover": [
+        1024,
+        676,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens",
+          "Ephemera"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "IBM"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "americanairlines-palmsprings1970",
+      "title": "Palm Springs Travel Poster",
+      "description": "This wonderful midcentury modern image comes from a vintage American Airlines travel poster for sunny Palm Springs, California.",
+      "year": "1970",
+      "classification": "Posters",
+      "creator": "American Airlines",
+      "catalogue": "Current catalogue",
+      "style": "Mid-century modern",
+      "format": "",
+      "source": "https://archives.design/collection/americanairlines-palmsprings1970",
+      "cover": [
+        1137,
+        676,
+        78,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Posters"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "American Airlines"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Mid-century modern"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Poster"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Diagonal / dynamic"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "ibm-ergonomicshandbook-1989",
+      "title": "IBM Ergonomics Handbook",
+      "description": "A reference book for IBM employees. It set standards for them like optimal keyboard height, proper posture, lighting, etc,. There is a name written in marker on the front cover that doesn’t appear to be original \\(unfortunately I wasn’t able to verify\\), but the interior spreads…",
+      "year": "1989",
+      "classification": "Information",
+      "creator": "IBM",
+      "catalogue": "Current catalogue",
+      "style": "Corporate identity modernism",
+      "format": "",
+      "source": "https://archives.design/collection/ibm-ergonomicshandbook-1989",
+      "cover": [
+        1248,
+        676,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Information"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "IBM"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Corporate identity modernism"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "google-thisismaterialdesign2014",
+      "title": "This is Material Design",
+      "description": "An introduction booklet to Google’s Material design language.",
+      "year": "2014",
+      "classification": "Interactive, Branding",
+      "creator": "Google",
+      "catalogue": "Current catalogue",
+      "style": "Corporate identity modernism",
+      "format": "",
+      "source": "https://archives.design/collection/google-thisismaterialdesign2014",
+      "cover": [
+        1365,
+        676,
+        70,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Interactive",
+          "Branding"
+        ],
+        "decade": [
+          "2010s"
+        ],
+        "creator": [
+          "Google"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Corporate identity modernism"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Uncertain"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Sparse / isolated"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "trademarksandsymbolsvol2",
+      "title": "Trademarks & Symbols Vol. 2",
+      "description": "Volume 2 of 2 of Kuwayama’s comprehensive book of trademarks and symbols from all over the world.",
+      "year": "1973",
+      "classification": "Branding, Education",
+      "creator": "Yasaburō Kuwayama",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/trademarksandsymbolsvol2",
+      "cover": [
+        1475,
+        676,
+        74,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Branding",
+          "Education"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Yasaburō Kuwayama"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "trademarksandsymbolsvol1",
+      "title": "Trademarks & Symbols Vol. 1",
+      "description": "Volume 1 of 2 of Kuwayama’s comprehensive book of trademarks and symbols from all over the world.",
+      "year": "1973",
+      "classification": "Branding, Education",
+      "creator": "Yasaburō Kuwayama",
+      "catalogue": "Current catalogue",
+      "style": "Postwar Japanese graphic modernism",
+      "format": "",
+      "source": "https://archives.design/collection/trademarksandsymbolsvol1",
+      "cover": [
+        1587,
+        676,
+        73,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Branding",
+          "Education"
+        ],
+        "decade": [
+          "1970s"
+        ],
+        "creator": [
+          "Yasaburō Kuwayama"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Postwar Japanese graphic modernism"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "linotype-corona",
+      "title": "Corona",
+      "description": "A specimen of the typeface Corona by Linotype. It was part of the Legibility Group series of newspaper types by Linotype and developed by their in-house design team. The lead type designer on this project was Chauncey H. Griffith, who was also known for his work on Bell Gothic.",
+      "year": "1951",
+      "classification": "Type Specimens",
+      "creator": "Chauncey H. Griffith",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/linotype-corona",
+      "cover": [
+        1698,
+        676,
+        76,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "Chauncey H. Griffith"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "ctf-specimen1947",
+      "title": "California Type Foundry Specimens",
+      "description": "Specimen book by the California Type Foundry \\(San Francisco\\). This was a 20th century typefoundry \\(“since 1941”\\) not to be confused with the 19th century typefoundry of the same name. This specimen is undated, but contains a price increase stamp effective April 1, 1947. The…",
+      "year": "1947",
+      "classification": "Type Specimens",
+      "creator": "California Type Foundry",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/ctf-specimen1947",
+      "cover": [
+        16,
+        788,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1940s"
+        ],
+        "creator": [
+          "California Type Foundry"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "typophiles-bforbennet",
+      "title": "Let’s Make B for Bennett",
+      "description": "A booklet by illustrator and type designer Warren Chappell, published by “Friends of Paul Bennett” \\(dated 1953-12-03\\), sketching the process of traditional type punchcutting using a counterpunch. The treatment is correct and well illustrated, but exceedingly brief. A portion of…",
+      "year": "1953",
+      "classification": "Education",
+      "creator": "Warren Chappell",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/typophiles-bforbennet",
+      "cover": [
+        136,
+        788,
+        64,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "Warren Chappell"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "apple-humaninterfaceguide1987",
+      "title": "Apple human interface guidelines",
+      "description": "This book outlines the UX/UI guidelines for how a Macintosh program look and behave. This edition defines the rules for the Apple Desktop Interface on the original Macintosh computers as well as the Apple II.",
+      "year": "1987",
+      "classification": "Education, Interactive",
+      "creator": "Addison-Wesley",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/apple-humaninterfaceguide1987",
+      "cover": [
+        238,
+        788,
+        83,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Interactive"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Addison-Wesley"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "continentalairlines-hawaiiposter",
+      "title": "Hawaii Travel Poster",
+      "description": "This travel poster features a Hawaiian surfer wearing a pink lei and red swim trunks. The bright colours and distinct black lines are very typical of the psychadelic posters of it’s period.",
+      "year": "1969",
+      "classification": "Posters",
+      "creator": "Continental Airlines",
+      "catalogue": "Current catalogue",
+      "style": "Psychedelic graphics",
+      "format": "",
+      "source": "https://archives.design/collection/continentalairlines-hawaiiposter",
+      "cover": [
+        358,
+        788,
+        67,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Posters"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "Continental Airlines"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Psychedelic graphics"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Poster"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Uncertain"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "detroittype-specimen1951",
+      "title": "Type by Detroit Type Foundry",
+      "description": "A type specimen booklet for the Detroit Type Foundry. It includes an index of types alongside a price list for each font size, from 6pt to 72pt.",
+      "year": "1951",
+      "classification": "Type Specimens",
+      "creator": "Detroit Type Foundry",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/detroittype-specimen1951",
+      "cover": [
+        486,
+        788,
+        35,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "Detroit Type Foundry"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Limited palette"
+        ]
+      }
+    },
+    {
+      "id": "atf-spartanfamily1953",
+      "title": "Spartan Family",
+      "description": "A type specimen for ATF’s Spartan Family. Spartan was designed as a response to the popularity of Futura.",
+      "year": "1953",
+      "classification": "Type Specimens",
+      "creator": "American Type Founders",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/atf-spartanfamily1953",
+      "cover": [
+        576,
+        788,
+        80,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1950s"
+        ],
+        "creator": [
+          "American Type Founders"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "aiga-graphicdesignusa11",
+      "title": "Graphic Design USA 11",
+      "description": "The AIGA graphic design annual for 1990. It shows the best designers in American graphic design from the period. It shows off the year’s most significant designs, and also contains the winners of the American Institute of Graphic Design’s 1990 awards.",
+      "year": "1990",
+      "classification": "Annuals, Books",
+      "creator": "American Institute of Graphic Arts",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/aiga-graphicdesignusa11",
+      "cover": [
+        689,
+        788,
+        78,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Annuals",
+          "Books"
+        ],
+        "decade": [
+          "1990s"
+        ],
+        "creator": [
+          "American Institute of Graphic Arts"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Earth / muted tones"
+        ]
+      }
+    },
+    {
+      "id": "ucla-punchcuttingessay",
+      "title": "An essay on the forgotten art of the punchcutter",
+      "description": "An essay that was published as a keepsake alongside a talk given by R. Hunter Middleton to the School of Library Service of the University of California at Los Angeles \\(UCLA\\).",
+      "year": "1965",
+      "classification": "Education",
+      "creator": "UCLA",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/ucla-punchcuttingessay",
+      "cover": [
+        798,
+        788,
+        84,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education"
+        ],
+        "decade": [
+          "1960s"
+        ],
+        "creator": [
+          "UCLA"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Brochure / ephemera"
+        ],
+        "treatment": [
+          "Drawing / illustration"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "updike-printingtypevol1",
+      "title": "Printing Types Volume 1",
+      "description": "",
+      "year": "1922",
+      "classification": "Education, Books",
+      "creator": "The Merrymount Press",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/updike-printingtypevol1",
+      "cover": [
+        919,
+        788,
+        65,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "The Merrymount Press"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Monochrome"
+        ]
+      }
+    },
+    {
+      "id": "updike-printingtypevol2",
+      "title": "Printing Types Volume 2",
+      "description": "",
+      "year": "1922",
+      "classification": "Education, Books",
+      "creator": "The Merrymount Press",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/updike-printingtypevol2",
+      "cover": [
+        1032,
+        788,
+        64,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "1920s"
+        ],
+        "creator": [
+          "The Merrymount Press"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "stoops-designdialogue",
+      "title": "Design Dialogue",
+      "description": "",
+      "year": "1983",
+      "classification": "Books",
+      "creator": "Davis Publications",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/stoops-designdialogue",
+      "cover": [
+        1132,
+        788,
+        88,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books"
+        ],
+        "decade": [
+          "1980s"
+        ],
+        "creator": [
+          "Davis Publications"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Grid-based"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "kozel-designmoments",
+      "title": "Design: the groundbreaking moments",
+      "description": "",
+      "year": "2013",
+      "classification": "Education, Books",
+      "creator": "Prestel",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/kozel-designmoments",
+      "cover": [
+        1247,
+        788,
+        81,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Education",
+          "Books"
+        ],
+        "decade": [
+          "2010s"
+        ],
+        "creator": [
+          "Prestel"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Photographic"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Layered / dense"
+        ],
+        "palette": [
+          "High-saturation multicolor"
+        ]
+      }
+    },
+    {
+      "id": "karimrashid1960-digipop",
+      "title": "Digipop",
+      "description": "",
+      "year": "2005",
+      "classification": "Books",
+      "creator": "Karim Rashid",
+      "catalogue": "Current catalogue",
+      "style": "Op Art and kinetic graphics",
+      "format": "",
+      "source": "https://archives.design/collection/karimrashid1960-digipop",
+      "cover": [
+        1359,
+        788,
+        81,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Books"
+        ],
+        "decade": [
+          "2000s"
+        ],
+        "creator": [
+          "Karim Rashid"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Borrow Only"
+        ],
+        "style": [
+          "Op Art and kinetic graphics"
+        ],
+        "family": [
+          "Postwar modernism"
+        ],
+        "format": [
+          "Book / cover"
+        ],
+        "treatment": [
+          "Geometric abstraction"
+        ],
+        "typography": [
+          "Sans serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "arstypographicav1n4",
+      "title": "Ars Typographica Vol. 1 No. 4",
+      "description": "",
+      "year": "1934",
+      "classification": "Ephemera",
+      "creator": "Frederic W. Goudy",
+      "catalogue": "Current catalogue",
+      "style": "Arts and Crafts",
+      "format": "",
+      "source": "https://archives.design/collection/arstypographicav1n4",
+      "cover": [
+        1476,
+        788,
+        72,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Ephemera"
+        ],
+        "decade": [
+          "1930s"
+        ],
+        "creator": [
+          "Frederic W. Goudy"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Arts and Crafts"
+        ],
+        "family": [
+          "Historical print"
+        ],
+        "format": [
+          "Periodical"
+        ],
+        "treatment": [
+          "Uncertain"
+        ],
+        "typography": [
+          "Decorative display"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Duotone / two-color"
+        ]
+      }
+    },
+    {
+      "id": "atf-typespecimenbook1934",
+      "title": "Book of American Types",
+      "description": "",
+      "year": "1934",
+      "classification": "Type Specimens",
+      "creator": "American Type Founders",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/atf-typespecimenbook1934",
+      "cover": [
+        1583,
+        788,
+        81,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1930s"
+        ],
+        "creator": [
+          "American Type Founders"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Serif"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    },
+    {
+      "id": "ludlow-typespecimenbook1930",
+      "title": "Ludlow Typefaces",
+      "description": "",
+      "year": "1930",
+      "classification": "Type Specimens",
+      "creator": "Ludlow Typograph",
+      "catalogue": "Current catalogue",
+      "style": "",
+      "format": "",
+      "source": "https://archives.design/collection/ludlow-typespecimenbook1930",
+      "cover": [
+        1695,
+        788,
+        81,
+        104
+      ],
+      "groups": {
+        "classification": [
+          "Type Specimens"
+        ],
+        "decade": [
+          "1930s"
+        ],
+        "creator": [
+          "Ludlow Typograph"
+        ],
+        "catalogue": [
+          "Current catalogue"
+        ],
+        "availability": [
+          "Always Available"
+        ],
+        "style": [
+          "Uncertain"
+        ],
+        "family": [
+          "Uncertain"
+        ],
+        "format": [
+          "Type specimen"
+        ],
+        "treatment": [
+          "Type-led"
+        ],
+        "typography": [
+          "Uncertain"
+        ],
+        "composition": [
+          "Centered / symmetrical"
+        ],
+        "palette": [
+          "Uncertain"
+        ]
+      }
+    }
+  ],
+  "fields": {
+    "classification": "Classification",
+    "decade": "Decade",
+    "creator": "Creator / publisher",
+    "catalogue": "Catalogue",
+    "availability": "Availability",
+    "style": "Design style",
+    "family": "Style family",
+    "format": "Artwork format",
+    "treatment": "Visual treatment",
+    "typography": "Typography",
+    "composition": "Composition",
+    "palette": "Palette"
+  },
+  "icons": {
+    "classification": {
+      "Unclassified": "unknown",
+      "Editorial": "periodical",
+      "Education": "lesson",
+      "Type Specimens": "specimen",
+      "Typography": "typography",
+      "Branding": "identity",
+      "Posters": "poster",
+      "Annuals": "periodical",
+      "Books": "book",
+      "Ephemera": "ephemera",
+      "Packaging": "packaging",
+      "Information": "information",
+      "Interactive": "digital"
+    },
+    "decade": {
+      "1970s": "decade",
+      "1450s": "decade",
+      "1980s": "decade",
+      "1990s": "decade",
+      "2010s": "decade",
+      "1960s": "decade",
+      "1920s": "decade",
+      "1940s": "decade",
+      "1950s": "decade",
+      "1870s": "decade",
+      "1900s": "decade",
+      "1840s": "decade",
+      "1880s": "decade",
+      "1890s": "decade",
+      "1860s": "decade",
+      "2000s": "decade",
+      "1820s": "decade",
+      "1830s": "decade",
+      "1730s": "decade",
+      "1930s": "decade",
+      "1760s": "decade"
+    },
+    "creator": {
+      "National Museums of Canada": "creator",
+      "Cape Dorset · West Baffin Eskimo Co-Operative": "creator",
+      "The National Geographic Society": "creator",
+      "Mainz · Johannes Gutenberg": "creator",
+      "Emigre Inc.": "creator",
+      "Ellen Lupton": "creator",
+      "Toronto · Carl Dair": "creator",
+      "Toronto · Canada Printing Ink Co.": "creator",
+      "Harold Curwen": "creator",
+      "Baltotype": "creator",
+      "Carl Dair": "creator",
+      "Wm. H. Page & Co.": "creator",
+      "Apple": "creator",
+      "NASA": "creator",
+      "American Type Founders": "creator",
+      "Baltimore Type": "creator",
+      "George Bruce & Co": "creator",
+      "Hamilton Manufacturing Co.": "creator",
+      "Mackellar Smiths & Jordan Co.": "creator",
+      "Rand & Avery Co.": "creator",
+      "Tubbs & Co.": "creator",
+      "American Institute of Graphic Arts": "creator",
+      "Massimo Vignelli": "creator",
+      "Creator unlisted": "unknown",
+      "Newberry Library": "creator",
+      "Graphis Press": "creator",
+      "Lindsay Type Foundry": "creator",
+      "Emma Willard": "creator",
+      "William Caslon I": "creator",
+      "Jan White": "creator",
+      "Kees Broos; Paul Hefting": "creator",
+      "The Studio Ltd.": "creator",
+      "Deberny et Peignot": "creator",
+      "Canadian Broadcasting Corporation / Société Radio Canada": "creator",
+      "Schelter & Giesecke": "creator",
+      "Woody Pirtle": "creator",
+      "Arthur Brown & Bro., Inc.": "creator",
+      "Mergenthaler Linotype Company": "creator",
+      "Maybe Marcello Nizzoli (unverified)": "creator",
+      "Tri-Arts Press": "creator",
+      "Photo Typositor, Inc.": "creator",
+      "Hunt Pen Co.": "creator",
+      "Olivetti & Co.": "creator",
+      "Terrence McCaffery": "creator",
+      "Emory Douglas": "creator",
+      "Crowell": "creator",
+      "W. E. B. Du Bois": "creator",
+      "Microsoft": "creator",
+      "Susan Kare; Bill Atkinson": "creator",
+      "Johanna Drucker": "creator",
+      "George Guido": "creator",
+      "Kenneth Hiebert; Cypher Press": "creator",
+      "Bertieri Istituto Grafico": "creator",
+      "Colton Press": "creator",
+      "Pierre Simon Fournier": "creator",
+      "Aloha Airlines": "creator",
+      "IBM": "creator",
+      "Adrian Frutiger; Deberny et Peignot": "creator",
+      "William Addison Dwiggins": "creator",
+      "Harvard College Library Department of Printing and Graphic Arts": "creator",
+      "American Airlines": "creator",
+      "Google": "creator",
+      "Yasaburō Kuwayama": "creator",
+      "Chauncey H. Griffith": "creator",
+      "California Type Foundry": "creator",
+      "Warren Chappell": "creator",
+      "Addison-Wesley": "creator",
+      "Continental Airlines": "creator",
+      "Detroit Type Foundry": "creator",
+      "UCLA": "creator",
+      "The Merrymount Press": "creator",
+      "Davis Publications": "creator",
+      "Prestel": "creator",
+      "Karim Rashid": "creator",
+      "Frederic W. Goudy": "creator",
+      "Ludlow Typograph": "creator"
+    },
+    "catalogue": {
+      "Historical entries": "historical",
+      "Current catalogue": "collection"
+    },
+    "availability": {
+      "Availability unlisted": "unknown",
+      "Archive Exclusive": "external",
+      "Always Available": "open",
+      "Borrow Only": "limited"
+    },
+    "style": {
+      "Swiss / International Typographic Style": "swiss-grid",
+      "Uncertain": "uncertain",
+      "Renaissance book typography": "historical-print",
+      "Early digital graphics": "early-digital",
+      "Contemporary editorial minimalism": "minimalism",
+      "Victorian commercial print": "historical-print",
+      "Corporate identity modernism": "identity",
+      "Art Deco": "modernist-geometry",
+      "Activist screenprint graphics": "print",
+      "Baroque and Rococo print": "ornament",
+      "Dada photomontage": "collage",
+      "Mid-century modern": "mid-century",
+      "Postwar Japanese graphic modernism": "minimalism",
+      "Psychedelic graphics": "psychedelic",
+      "Op Art and kinetic graphics": "optical-pop",
+      "Arts and Crafts": "historical-print"
+    },
+    "family": {
+      "Postwar modernism": "mid-century",
+      "Uncertain": "uncertain",
+      "Historical print": "historical-print",
+      "Digital and contemporary": "early-digital",
+      "Early modernism": "bauhaus",
+      "Postmodern and independent": "postmodern"
+    },
+    "format": {
+      "Book / cover": "book",
+      "Periodical": "periodical",
+      "Uncertain": "uncertain",
+      "Type specimen": "specimen",
+      "Brochure / ephemera": "ephemera",
+      "Identity / standards manual": "identity",
+      "Packaging / label": "packaging",
+      "Information graphic": "information",
+      "Digital artifact": "digital",
+      "Poster": "poster"
+    },
+    "treatment": {
+      "Drawing / illustration": "illustration",
+      "Photographic": "camera",
+      "Uncertain": "uncertain",
+      "Collage / montage": "collage",
+      "Type-led": "typography",
+      "Geometric abstraction": "modernist-geometry",
+      "Print texture": "print",
+      "Digital rendering": "pixel"
+    },
+    "typography": {
+      "Sans serif": "sans",
+      "Serif": "serif",
+      "Blackletter": "historical-print",
+      "Uncertain": "uncertain",
+      "Decorative display": "ornament",
+      "Hand lettering / script": "script",
+      "Slab serif": "serif"
+    },
+    "composition": {
+      "Diagonal / dynamic": "diagonal",
+      "Centered / symmetrical": "symmetry",
+      "Grid-based": "grid",
+      "Uncertain": "uncertain",
+      "Layered / dense": "maximalism",
+      "Asymmetric": "asymmetry",
+      "Sparse / isolated": "minimalism",
+      "All-over pattern": "optical-pop"
+    },
+    "palette": {
+      "Uncertain": "uncertain",
+      "Limited palette": "palette",
+      "Duotone / two-color": "duotone",
+      "Monochrome": "monochrome",
+      "Earth / muted tones": "muted",
+      "High-saturation multicolor": "saturated"
+    }
+  }
+}
