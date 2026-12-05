@@ -46,6 +46,18 @@ It is an example of exploring and citing relationships, not a comprehensive or c
 
 ---
 
+# Archives Design artwork graph
+
+[Open the canonical Loom page](https://castlemilk.github.io/loom/studio/archives-design/)
+
+Browse a snapshot of 128 graphic design books, posters and other printed works. Search titles and metadata, group the graph by a catalogue field or a visual label, or open the list to sort the records.
+
+Force and Hybrid move artwork away from central group icons. Auto fit follows the cover proportions. Portrait, Square and Landscape keep a consistent card shape.
+
+[Download the snapshot metadata](https://castlemilk.github.io/loom/examples/archives-design/corpus.json) · [Original archive](https://archives.design/)
+
+---
+
 # Wikispeedia: Wikipedia topic map
 
 [Open the canonical Loom page](https://castlemilk.github.io/loom/studio/wikispeedia/)
@@ -200,7 +212,7 @@ Start in an empty directory with Node.js 22.12 or newer and npm. Vite serves the
 
 ```bash
 npm init -y
-npm install https://castlemilk.github.io/loom/packages/af9647cf62ffa889fcf02ddea9eab253c1837da0/loom-core-0.1.0.tgz
+npm install https://castlemilk.github.io/loom/packages/ac471302a0b3dd663ca60246680f3c19b06bdec4/loom-core-0.1.0.tgz
 npm install --save-dev vite
 ```
 

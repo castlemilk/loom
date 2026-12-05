@@ -12,7 +12,7 @@ Start in an empty directory with Node.js 22.12 or newer and npm. Vite serves the
 
 ```bash
 npm init -y
-npm install https://castlemilk.github.io/loom/packages/af9647cf62ffa889fcf02ddea9eab253c1837da0/loom-core-0.1.0.tgz
+npm install https://castlemilk.github.io/loom/packages/ac471302a0b3dd663ca60246680f3c19b06bdec4/loom-core-0.1.0.tgz
 npm install --save-dev vite
 ```
 
