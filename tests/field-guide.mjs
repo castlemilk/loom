@@ -55,8 +55,11 @@ export async function fieldGuide(context, home) {
   await checkWidth()
   assert.equal(await canvas.count(), 0)
   assert.equal(requests.some((path) => path.endsWith('wire-model.json') || path.includes('/graphs/knowledge.json')), false)
+  const guideArtwork = ['explore.webp', 'layout.webp', 'groups.webp', 'style.webp']
   const illustrations = await page.locator('.example-list img').evaluateAll((images) => images.map((img) => new URL(img.src).pathname.split('/').at(-1)))
-  assert.deepEqual(illustrations, ['explore.webp','layout.webp','groups.webp','style.webp'])
+  assert.deepEqual(illustrations, [...guideArtwork, 'explore.webp'])
+  assert.equal(await page.locator('.example-list').getByRole('link', { name: 'Archives Design', exact: true }).getAttribute('href'),
+    new URL('studio/archives-design/', home).pathname)
   const bounds = await plate.boundingBox()
   await launch.click()
   await page.locator('[data-preview="live"]').waitFor()
@@ -81,7 +84,7 @@ export async function fieldGuide(context, home) {
   await page.getByRole('link', { name: 'Artwork', exact: true }).click()
   await page.getByRole('heading', { name: 'Loom artwork.' }).waitFor()
   const drawingLinks = await page.locator('.drawing-sheet a[download]').evaluateAll((links) => links.map((link) => new URL(link.href).pathname.split('/').at(-1)))
-  assert.deepEqual(drawingLinks, illustrations)
+  assert.deepEqual(drawingLinks, guideArtwork)
   assert.equal(await page.locator('.pigments dt').count(), 4)
   await capture('field-guide-artwork')
   await page.setViewportSize({ width: 320, height: 720 })
