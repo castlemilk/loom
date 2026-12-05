@@ -12,14 +12,16 @@ const normalize = (value) => String(value ?? '').normalize('NFKD').toLocaleLower
 export function mountArchiveDemo(host, data, assets, workerURL) {
   const doc = host.ownerDocument
   const atlasURL = new URL('covers.webp', assets).href
+  const title = data.title ?? 'Archives Design'
+  const columns = data.columns ?? [['year', 'Year'], ['classification', 'Classification'], ['creator', 'Creator'], ['style', 'Design style']]
   const groups = (record, field) => record.groups[field]
   const iconURL = (icon) => new URL('icons/knowledge-' + icon + '.webp', assets).href
   const indexed = data.entries.map(record => ({
-    record, text: normalize([record.title, record.creator, record.classification, record.year, ...Object.values(record.groups).flat()].join(' ')),
+    record, text: normalize([record.title, record.creator, record.classification, record.year, record.tags, ...Object.values(record.groups).flat()].join(' ')),
   }))
   const lifetime = new AbortController()
   host.innerHTML = `
-    <div class="la-header"><div><h1>Archives Design</h1><p>Graphic design books, posters and other printed works.</p></div>
+    <div class="la-header"><div><h1></h1><p></p></div>
       <div class="la-tabs" role="tablist" aria-label="Archive view">
         <button type="button" role="tab" id="la-graph-tab" aria-controls="la-results" data-view="graph">Graph</button>
         <button type="button" role="tab" id="la-list-tab" aria-controls="la-results" data-view="list">List</button>
@@ -51,8 +53,13 @@ export function mountArchiveDemo(host, data, assets, workerURL) {
       </div>
       <aside class="la-inspector" aria-label="Artwork details" hidden></aside>
     </div>
-    <p class="la-source">Source collection and cover previews from <a href="https://archives.design/" rel="noreferrer">Archives Design</a>.</p>`
+    <p class="la-source">Source collection and cover previews from <a rel="noreferrer"></a>.</p>`
   const find = (selector) => host.querySelector(selector)
+  find('.la-header h1').textContent = title
+  find('.la-header p').textContent = data.description ?? 'Graphic design books, posters and other printed works.'
+  const sourceLink = find('.la-source a')
+  sourceLink.href = data.source ?? 'https://archives.design/'
+  sourceLink.textContent = data.credit ?? title
   const form = Object.fromEntries(['group', 'filter', 'layout', 'shape'].map(key => [key, find(`[data-field="${key}"]`)]))
   const search = find('input'), graphPanel = find('.la-graph'), listPanel = find('.la-list'), inspector = find('.la-inspector')
   const stage = find('.la-stage'), canvas = find('canvas'), status = find('.la-status')
@@ -103,16 +110,19 @@ export function mountArchiveDemo(host, data, assets, workerURL) {
     heading.tabIndex = -1
     const cover = element('div')
     cover.className = 'la-detail-cover'
-    paintCover(cover, record.cover, data.atlas, atlasURL, [240, 138])
+    paintCover(cover, record.cover, data.atlas, atlasURL, [240, 138], record.thumbnail)
     const fields = element('dl')
-    for (const [label, value] of [['Year', record.year], ['Classification', record.classification], ['Creator', record.creator], ['Design style', record.style], ['Catalogue', record.catalogue]]) {
+    for (const [label, value] of [...columns.map(([field, label]) => [label, record[field]]),
+      ['Catalogue', record.catalogue], ['Credit', data.credit], ['Rights', record.rights]]) {
       if (value) fields.append(element('dt', label), element('dd', value))
     }
     const link = element('a', 'Open source ↗')
     link.href = record.source
     link.target = '_blank'
     link.rel = 'noreferrer'
-    inspector.append(close, heading, cover, element('p', record.description), fields, link)
+    inspector.append(close, heading, cover)
+    if (record.description) inspector.append(element('p', record.description))
+    inspector.append(fields, link)
     heading.focus({ preventScroll: true })
   }
 
@@ -135,7 +145,7 @@ export function mountArchiveDemo(host, data, assets, workerURL) {
     const counts = new Map()
     for (const record of visible) for (const name of groups(record, group)) counts.set(name, (counts.get(name) ?? 0) + 1)
     const hub = (id, label, kind, icon) => ({ id, label, kind, section: label, icon: iconURL(icon), markerColor: parchment.bg })
-    graphNodes = [hub(rootId, 'Archives Design', 'hub', 'archive')]
+    graphNodes = [hub(rootId, title, 'hub', 'archive')]
     const links = []
     const groupId = (name) => 'group:' + name
     for (const [name] of counts) {
@@ -155,7 +165,7 @@ export function mountArchiveDemo(host, data, assets, workerURL) {
         nodes: graphNodes, links, mode: loomMode,
         ...(loomMode === 'drift' && { sim: 'worker', workerURL }),
         layout: { blend, repulsion: 4, linkDistance: 115, laneGap: 230, rowGap: 110, orbitGap: 110,
-          laneBy: node => node.section, laneOrder: ['Archives Design', ...counts.keys()],
+          laneBy: node => node.section, laneOrder: [title, ...counts.keys()],
           anchor: mode === 'hybrid' ? clusters.anchor : undefined },
         theme: { ...parchment, labels: { visibility: 'none' },
           nodes: { artwork: false, ringWidth: 0, resolve: node => ({ radius: node.record ? artworkRadius : hubRadius, shape: 'circle' }) },
@@ -201,7 +211,7 @@ export function mountArchiveDemo(host, data, assets, workerURL) {
     if (!visible.length) return
     const sorted = [...visible].sort((a, b) => (descending ? -1 : 1) * String(a[sort]).localeCompare(String(b[sort]), undefined, { numeric: true }))
     const table = element('table'), head = table.createTHead().insertRow(), body = table.createTBody()
-    for (const [field, name] of [['title', 'Title'], ['year', 'Year'], ['classification', 'Classification'], ['creator', 'Creator'], ['style', 'Design style']]) {
+    for (const [field, name] of [['title', 'Title'], ...columns]) {
       const th = element('th')
       const button = element('button', name)
       button.type = 'button'
@@ -215,12 +225,12 @@ export function mountArchiveDemo(host, data, assets, workerURL) {
       const cover = element('span'), button = element('button', record.title)
       cover.className = 'la-list-cover'
       const face = element('span')
-      paintCover(face, record.cover, data.atlas, atlasURL, [32, 38])
+      paintCover(face, record.cover, data.atlas, atlasURL, [32, 38], record.thumbnail)
       cover.append(face)
       button.type = 'button'
       button.onclick = () => recordSelection(record, button)
       first.append(cover, button)
-      for (const value of [record.year, record.classification, record.creator, record.style]) row.insertCell().textContent = value || '—'
+      for (const [field] of columns) row.insertCell().textContent = record[field] || '—'
     }
     const scroller = element('div')
     scroller.className = 'la-table-wrap'

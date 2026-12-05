@@ -17,12 +17,18 @@ export function cardSize(shape, cover) {
   return { w: w * scale, h: h * scale }
 }
 
-export function paintCover(element, cover, atlas, atlasURL, bounds) {
+export function paintCover(element, cover, atlas, atlasURL, bounds, thumbnail) {
   if (!cover) return
   const [x, y, w, h] = cover
-  const [width, height] = atlas
   element.style.aspectRatio = w / h
   if (bounds) element.style.width = Math.min(bounds[0], bounds[1] * w / h) + 'px'
+  if (thumbnail) {
+    element.style.backgroundImage = `url("${thumbnail}")`
+    element.style.backgroundSize = 'contain'
+    element.style.backgroundPosition = 'center'
+    return
+  }
+  const [width, height] = atlas
   element.style.backgroundImage = `url("${atlasURL}")`
   element.style.backgroundSize = `${100 * width / w}% ${100 * height / h}%`
   element.style.backgroundPosition = `${100 * x / (width - w)}% ${100 * y / (height - h)}%`

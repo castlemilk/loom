@@ -45,7 +45,7 @@ export function attachArtwork(graph, stage, nodes, atlas, atlasURL, shape, selec
     face.className = 'la-card-face'
     const cover = document.createElement('span')
     cover.className = 'la-card-cover'
-    paintCover(cover, card.node.record.cover, atlas, atlasURL)
+    paintCover(cover, card.node.record.cover, atlas, atlasURL, undefined, card.node.record.thumbnail)
     const faceWidth = card.size.w, faceHeight = card.size.h
     if (card.node.record.cover) {
       const ratio = card.node.record.cover[2] / card.node.record.cover[3]

@@ -51,6 +51,11 @@ export async function publicMarkdown(site) {
       'Force and Hybrid move artwork away from central group icons. Auto fit follows the cover proportions. Portrait, Square and Landscape keep a consistent card shape.',
       link('Download the snapshot metadata', 'examples/archives-design/corpus.json') + ' · ' + namedLink('Original archive', 'https://archives.design/'),
     ])],
+    'studio/letterform-commons/': ['Letterform Archive on Flickr Commons', paragraph([
+      'Explore 20 recent photos from Letterform Archive’s Flickr Commons collection. Search titles and metadata, group by classification, foundry, decade or tag, and use the list to sort the records.',
+      'Each preview links to its original Flickr photo and carries the photo’s Commons rights statement. Decades come from source tags. The Flickr upload date describes the photograph’s publication on Flickr.',
+      link('View snapshot metadata', 'examples/letterform-commons/corpus.json') + ' · ' + namedLink('Letterform Archive on Flickr Commons', 'https://commons.flickr.org/members/letterformarchive/'),
+    ])],
     'studio/wikispeedia/': ['Wikispeedia: Wikipedia topic map', paragraph([
       'Explore the historical Wikispeedia dataset of 4,604 articles and 119,882 directed hyperlinks. Open a topic to expand its articles; inspect selected cross-topic links to reach an archived source. Not every link has a retained excerpt.',
       'The on-demand version reads clusters through SQLite/WASM over HTTP byte ranges. The all-at-once option loads the equivalent data from JSON.',

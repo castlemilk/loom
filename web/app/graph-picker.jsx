@@ -20,6 +20,7 @@ const groups = [
     [
       ['cards', 'Around Canva · cards', 'cards/'],
       ['archives-design', 'Archives Design · artwork graph', 'archives-design/'],
+      ['letterform-commons', 'Letterform Archive · Flickr Commons', 'letterform-commons/'],
       ['model', 'Wire model', '?example=wire-model'],
       ['sections', 'Section atlas', '?example=clusters'],
     ],

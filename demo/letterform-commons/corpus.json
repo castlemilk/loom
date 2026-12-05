@@ -1,0 +1,788 @@
+{
+  "title": "Letterform Archive",
+  "description": "Recent uploads from Letterform Archive’s Flickr Commons collection.",
+  "credit": "Letterform Archive on Flickr Commons",
+  "source": "https://commons.flickr.org/members/letterformarchive/",
+  "snapshotDate": "2026-12-05",
+  "columns": [
+    [
+      "classification",
+      "Classification"
+    ],
+    [
+      "creator",
+      "Foundry"
+    ],
+    [
+      "decades",
+      "Decades"
+    ],
+    [
+      "tags",
+      "Tags"
+    ],
+    [
+      "uploaded",
+      "Flickr upload"
+    ]
+  ],
+  "fields": {
+    "classification": "Classification",
+    "creator": "Foundry",
+    "decade": "Decade",
+    "tags": "Tags"
+  },
+  "icons": {
+    "classification": {
+      "Type specimen": "specimen",
+      "Typeface": "typography",
+      "Book": "book",
+      "Unclassified": "unknown",
+      "Artist’s book": "book"
+    },
+    "creator": {
+      "Johannes Wagner": "creator",
+      "Gans": "creator"
+    },
+    "decade": {
+      "1940s": "decade",
+      "1950s": "decade"
+    },
+    "tags": {
+      "photography": "classification",
+      "typespecimen": "classification",
+      "fashion": "classification",
+      "1940s": "classification",
+      "1950s": "classification",
+      "spanish": "classification",
+      "script": "classification",
+      "formalscript": "classification",
+      "jimparkinson": "classification",
+      "dorothyayule": "classification",
+      "artist’sbooks": "classification",
+      "typography": "classification",
+      "miniaturebooks": "classification"
+    }
+  },
+  "entries": [
+    {
+      "id": "flickr-55610546590",
+      "title": "Gong type specimen",
+      "classification": "Type specimen",
+      "creator": "Johannes Wagner",
+      "decades": "1940s, 1950s",
+      "tags": "photography, typespecimen, type:foundry=johanneswagner, type:face=gong, fashion, 1940s, 1950s",
+      "uploaded": "2026-10-25",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/55610546590/",
+      "thumbnail": "https://live.staticflickr.com/65535/55610546590_c54b1773f7_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        168
+      ],
+      "groups": {
+        "classification": [
+          "Type specimen"
+        ],
+        "creator": [
+          "Johannes Wagner"
+        ],
+        "decade": [
+          "1940s",
+          "1950s"
+        ],
+        "tags": [
+          "photography",
+          "typespecimen",
+          "fashion",
+          "1940s",
+          "1950s"
+        ]
+      }
+    },
+    {
+      "id": "flickr-55610546720",
+      "title": "Gong type specimen",
+      "classification": "Type specimen",
+      "creator": "Johannes Wagner",
+      "decades": "1940s, 1950s",
+      "tags": "photography, typespecimen, type:foundry=johanneswagner, type:face=gong, fashion, 1940s, 1950s",
+      "uploaded": "2026-10-25",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/55610546720/",
+      "thumbnail": "https://live.staticflickr.com/65535/55610546720_e427b8778c_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        167
+      ],
+      "groups": {
+        "classification": [
+          "Type specimen"
+        ],
+        "creator": [
+          "Johannes Wagner"
+        ],
+        "decade": [
+          "1940s",
+          "1950s"
+        ],
+        "tags": [
+          "photography",
+          "typespecimen",
+          "fashion",
+          "1940s",
+          "1950s"
+        ]
+      }
+    },
+    {
+      "id": "flickr-55610546595",
+      "title": "Gong type specimen",
+      "classification": "Type specimen",
+      "creator": "Johannes Wagner",
+      "decades": "1940s, 1950s",
+      "tags": "photography, typespecimen, type:foundry=johanneswagner, type:face=gong, fashion, 1940s, 1950s",
+      "uploaded": "2026-10-25",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/55610546595/",
+      "thumbnail": "https://live.staticflickr.com/65535/55610546595_a0ac019c0b_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        167
+      ],
+      "groups": {
+        "classification": [
+          "Type specimen"
+        ],
+        "creator": [
+          "Johannes Wagner"
+        ],
+        "decade": [
+          "1940s",
+          "1950s"
+        ],
+        "tags": [
+          "photography",
+          "typespecimen",
+          "fashion",
+          "1940s",
+          "1950s"
+        ]
+      }
+    },
+    {
+      "id": "flickr-55609127927",
+      "title": "Gong type specimen",
+      "classification": "Type specimen",
+      "creator": "Johannes Wagner",
+      "decades": "1940s, 1950s",
+      "tags": "photography, typespecimen, type:foundry=johanneswagner, type:face=gong, fashion, 1940s, 1950s",
+      "uploaded": "2026-10-25",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/55609127927/",
+      "thumbnail": "https://live.staticflickr.com/65535/55609127927_3244405071_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        169
+      ],
+      "groups": {
+        "classification": [
+          "Type specimen"
+        ],
+        "creator": [
+          "Johannes Wagner"
+        ],
+        "decade": [
+          "1940s",
+          "1950s"
+        ],
+        "tags": [
+          "photography",
+          "typespecimen",
+          "fashion",
+          "1940s",
+          "1950s"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54810946539",
+      "title": "Inglesa Excelsior, Gans specimen",
+      "classification": "",
+      "creator": "",
+      "decades": "",
+      "tags": "",
+      "uploaded": "2025-09-25",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54810946539/",
+      "thumbnail": "https://live.staticflickr.com/65535/54810946539_99b4bd30d8_m.jpg",
+      "cover": [
+        0,
+        0,
+        158,
+        240
+      ],
+      "groups": {
+        "classification": [
+          "Unclassified"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "Tags unlisted"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54809828232",
+      "title": "Escritura Isabel, Gans specimen",
+      "classification": "Type specimen",
+      "creator": "Gans",
+      "decades": "",
+      "tags": "type:face=escrituraisabel, type:foundry=gans, spanish, typespecimen, script, formalscript",
+      "uploaded": "2025-09-25",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54809828232/",
+      "thumbnail": "https://live.staticflickr.com/65535/54809828232_50380981a9_m.jpg",
+      "cover": [
+        0,
+        0,
+        159,
+        240
+      ],
+      "groups": {
+        "classification": [
+          "Type specimen"
+        ],
+        "creator": [
+          "Gans"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "spanish",
+          "typespecimen",
+          "script",
+          "formalscript"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54629008810",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_0500001",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54629008810/",
+      "thumbnail": "https://live.staticflickr.com/65535/54629008810_ce3e4749d6_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54627838187",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_1300003",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54627838187/",
+      "thumbnail": "https://live.staticflickr.com/65535/54627838187_7ef2693fc7_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54628913344",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_1600004",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54628913344/",
+      "thumbnail": "https://live.staticflickr.com/65535/54628913344_0151594557_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54628913349",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_2200005",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54628913349/",
+      "thumbnail": "https://live.staticflickr.com/65535/54628913349_6de4284fd7_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54628913354",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_3200006",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54628913354/",
+      "thumbnail": "https://live.staticflickr.com/65535/54628913354_8ecf33a52e_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54628928953",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_4500007",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54628928953/",
+      "thumbnail": "https://live.staticflickr.com/65535/54628928953_a1f2385541_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54628928963",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_4800009",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54628928963/",
+      "thumbnail": "https://live.staticflickr.com/65535/54628928963_7b10a55685_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54627838207",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_5400008",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54627838207/",
+      "thumbnail": "https://live.staticflickr.com/65535/54627838207_33a1b0c39a_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54627838252",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_5600010",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54627838252/",
+      "thumbnail": "https://live.staticflickr.com/65535/54627838252_d6d1bb0091_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54627838247",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_5700011",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54627838247/",
+      "thumbnail": "https://live.staticflickr.com/65535/54627838247_9641fbc05f_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54628713306",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_5800012",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54628713306/",
+      "thumbnail": "https://live.staticflickr.com/65535/54628713306_7381b1086e_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54627838257",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 00_5900013",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54627838257/",
+      "thumbnail": "https://live.staticflickr.com/65535/54627838257_962a23bdee_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54628713311",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 01_0000014",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54628713311/",
+      "thumbnail": "https://live.staticflickr.com/65535/54628713311_872082ee86_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    },
+    {
+      "id": "flickr-54627838267",
+      "title": "Dorothy A. Yule, 75 Faces, 75 Words, 2016 - 01_0100015",
+      "classification": "Artist’s book",
+      "creator": "",
+      "decades": "",
+      "tags": "jimparkinson, dorothyayule, artist’sbooks, typography, miniaturebooks",
+      "uploaded": "2025-07-02",
+      "rights": "No known copyright restrictions",
+      "source": "https://www.flickr.com/photos/letterformarchive/54627838267/",
+      "thumbnail": "https://live.staticflickr.com/65535/54627838267_a641ce08fc_m.jpg",
+      "cover": [
+        0,
+        0,
+        240,
+        135
+      ],
+      "groups": {
+        "classification": [
+          "Artist’s book"
+        ],
+        "creator": [
+          "Foundry unlisted"
+        ],
+        "decade": [
+          "Decade unlisted"
+        ],
+        "tags": [
+          "jimparkinson",
+          "dorothyayule",
+          "artist’sbooks",
+          "typography",
+          "miniaturebooks"
+        ]
+      }
+    }
+  ]
+}
