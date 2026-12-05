@@ -58,6 +58,18 @@ Force and Hybrid move artwork away from central group icons. Auto fit follows th
 
 ---
 
+# Letterform Archive on Flickr Commons
+
+[Open the canonical Loom page](https://castlemilk.github.io/loom/studio/letterform-commons/)
+
+Explore 20 recent photos from Letterform Archive’s Flickr Commons collection. Search titles and metadata, group by classification, foundry, decade or tag, and use the list to sort the records.
+
+Each preview links to its original Flickr photo and carries the photo’s Commons rights statement. Decades come from source tags. The Flickr upload date describes the photograph’s publication on Flickr.
+
+[View snapshot metadata](https://castlemilk.github.io/loom/examples/letterform-commons/corpus.json) · [Letterform Archive on Flickr Commons](https://commons.flickr.org/members/letterformarchive/)
+
+---
+
 # Wikispeedia: Wikipedia topic map
 
 [Open the canonical Loom page](https://castlemilk.github.io/loom/studio/wikispeedia/)
@@ -212,7 +224,7 @@ Start in an empty directory with Node.js 22.12 or newer and npm. Vite serves the
 
 ```bash
 npm init -y
-npm install https://castlemilk.github.io/loom/packages/ac471302a0b3dd663ca60246680f3c19b06bdec4/loom-core-0.1.0.tgz
+npm install https://castlemilk.github.io/loom/packages/318adda7cd38044b3465fb15ae0429348ef75ace/loom-core-0.1.0.tgz
 npm install --save-dev vite
 ```
 
