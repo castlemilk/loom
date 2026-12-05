@@ -5,10 +5,18 @@ export async function archiveDemo(page, url, { touch = false } = {}) {
   const requests = []
   page.on('pageerror', error => errors.push(error.message))
   page.on('request', request => requests.push(request.url()))
+  await page.addInitScript(() => {
+    window.archiveHeadings = 0
+    new MutationObserver(() => {
+      const headings = [...document.querySelectorAll('h1')].filter(heading => heading.textContent === 'Archives Design')
+      window.archiveHeadings = Math.max(window.archiveHeadings, headings.length)
+    }).observe(document, { childList: true, subtree: true })
+  })
   await page.goto(url)
-  await page.getByRole('heading', { name: 'Archives Design', exact: true }).waitFor()
   const graph = page.getByLabel('Interactive archive graph', { exact: true })
   await graph.waitFor()
+  assert.equal(await page.evaluate(() => window.archiveHeadings), 1, 'The archive has one heading throughout loading')
+  await page.getByRole('heading', { name: 'Archives Design', exact: true }).waitFor()
   await page.waitForFunction(() => document.querySelectorAll('.la-card:not([hidden])').length > 20)
   assert.ok(page.workers().some(worker => worker.url().endsWith('/layout-worker.js')))
   const covers = () => requests.filter(url => url.endsWith('/covers.webp'))
