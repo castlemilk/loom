@@ -40,6 +40,14 @@ const browser = await chromium.launch({
 function siteContext(options = {}) {
   return browser.newContext({ viewport: { width: 1160, height: 760 }, reducedMotion: 'reduce', ...options })
 }
+async function checkArchive(context, demo, url, options) {
+  const page = await context.newPage()
+  try {
+    return await demo(page, url, options)
+  } finally {
+    await page.close()
+  }
+}
 try {
   const context = await siteContext()
   const desktopMenu = await studioMenu(context, url)
@@ -57,11 +65,11 @@ try {
   await exampleJourney(context, home)
   await exampleJourney(mobile, home, true)
   const archive = new URL('studio/archives-design/', home).href
-  console.log({ archive: await archiveDemo(await context.newPage(), archive),
-    archiveMobile: await archiveDemo(await mobile.newPage(), archive, { touch: true }) })
+  console.log({ archive: await checkArchive(context, archiveDemo, archive),
+    archiveMobile: await checkArchive(mobile, archiveDemo, archive, { touch: true }) })
   const letterform = new URL('studio/letterform-commons/', home).href
-  console.log({ letterform: await letterformDemo(await context.newPage(), letterform),
-    letterformMobile: await letterformDemo(await mobile.newPage(), letterform, { touch: true }) })
+  console.log({ letterform: await checkArchive(context, letterformDemo, letterform),
+    letterformMobile: await checkArchive(mobile, letterformDemo, letterform, { touch: true }) })
   const docs = await sdkDocs(context, home)
   const mobileDocs = await sdkDocs(mobile, home, true)
   console.log({ docs, mobileDocs })
