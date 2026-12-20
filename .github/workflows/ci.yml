@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   core:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, cuttlefish, isolated, linux]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -26,7 +26,7 @@ jobs:
           path: artifacts/
   performance:
     if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: [self-hosted, loom-perf]
+    runs-on: [self-hosted, cuttlefish, loom-perf]
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -46,7 +46,7 @@ jobs:
           name: hardware-performance
           path: artifacts/performance.json
   mcp-oauth:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, cuttlefish, isolated, linux]
     timeout-minutes: 8
     env:
       LOOM_BROWSER_CHANNEL: chrome

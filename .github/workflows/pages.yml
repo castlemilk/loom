@@ -16,7 +16,7 @@ env:
 
 jobs:
   build:
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, cuttlefish, linux]
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
@@ -61,7 +61,7 @@ jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
     needs: build
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, cuttlefish, linux]
     outputs:
       url: ${{ steps.publish.outputs.url }}
     permissions:
@@ -100,7 +100,7 @@ jobs:
 
   verify:
     needs: deploy
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, cuttlefish, linux]
     timeout-minutes: 10
     env:
       PAGES_URL: ${{ needs.deploy.outputs.url }}
