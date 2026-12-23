@@ -14,7 +14,7 @@ concurrency:
 jobs:
   prepare:
     name: Test and pack
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, cuttlefish, linux]
     outputs:
       file: ${{ steps.package.outputs.file }}
       spec: ${{ steps.package.outputs.spec }}
@@ -70,7 +70,7 @@ jobs:
     name: Publish the tested archive
     if: github.event_name == 'push' && github.ref_type == 'tag'
     needs: prepare
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, cuttlefish, linux]
     permissions:
       contents: read
       id-token: write
@@ -100,7 +100,7 @@ jobs:
   verify:
     name: Verify the public installation
     needs: [prepare, publish]
-    runs-on: ubuntu-24.04
+    runs-on: [self-hosted, cuttlefish, linux]
     permissions:
       contents: read
       actions: write
